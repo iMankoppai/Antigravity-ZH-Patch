@@ -1,0 +1,2359 @@
+{
+  "version": 1,
+  "purpose": "官方客户端基线哈希清单；用于识别未知版本与错版备份。",
+  "baselines": [
+    {
+      "productVersion": "2.21.1",
+      "platform": "win32",
+      "arch": "x64",
+      "installedSha256": "15e9723d80681359fa97d269a1b937320746f26281772fe9fd69d8938dacf0cf",
+      "installedBytes": 4971017,
+      "installedPath": "C:/Users/24844/AppData/Local/Programs/antigravity/resources/app.asar",
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "embeddedKernelSha256": "d162d61fcf34b10667f3dd1f6f2a5509b0bcd487263d0b93e378de63b1e36020",
+      "recordedAt": "2026-10-09T16:19:38.082Z",
+      "backup": {
+        "path": "C:/Users/24844/AppData/Local/Programs/antigravity/resources/app.asar.bak",
+        "sha256": "d075e5d9ff01f8806016aa88c39bf1429f068a941fdbe46147d8409843e62113",
+        "bytes": 4633502,
+        "productVersion": "2.21.1",
+        "isPristine": true
+      },
+      "pristine": {
+        "sha256": "d075e5d9ff01f8806016aa88c39bf1429f068a941fdbe46147d8409843e62113",
+        "bytes": 4633502,
+        "productVersion": "2.21.1",
+        "source": "backup",
+        "path": "C:/Users/24844/AppData/Local/Programs/antigravity/resources/app.asar.bak",
+        "recordedAt": "2026-10-10T08:11:11.110Z"
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "void win.loadURL(newUrl);",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "void win.loadURL(url);",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": [
+        {
+          "sha256": "15e9723d80681359fa97d269a1b937320746f26281772fe9fd69d8938dacf0cf",
+          "kernelSha256": "d162d61fcf34b10667f3dd1f6f2a5509b0bcd487263d0b93e378de63b1e36020",
+          "bytes": 4971017,
+          "recordedAt": "2026-10-09T16:20:16.035Z"
+        },
+        {
+          "sha256": "c0a7c002346fbfe19ff3636ab005657375878d83208267e734d83132929e736b",
+          "kernelSha256": "35e87a35b0bcf0f0d5c39f6dcbd86d09abbbcf2bc37577b2cf7b922fe2509a80",
+          "bytes": 4974244,
+          "recordedAt": "2026-10-10T08:11:11.124Z"
+        }
+      ]
+    },
+    {
+      "productVersion": "2.22.0",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "259c83ffa266088dda6ede520a601bbf06cc5c34985cdf56c5d68549c98dbb0e",
+        "bytes": 4486221,
+        "productVersion": "2.22.0",
+        "source": "backup",
+        "path": "D:/Antigravity/resources/app.asar.bak",
+        "recordedAt": "2026-10-10T10:43:25.236Z"
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "void win.loadURL(newUrl);",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "void win.loadURL(url);",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": [
+        {
+          "sha256": "96d1c200e041e6d40d9c779c9cada57592a048d8e2da3305221afe9c5e4ca5ea",
+          "kernelSha256": "35e87a35b0bcf0f0d5c39f6dcbd86d09abbbcf2bc37577b2cf7b922fe2509a80",
+          "bytes": 4826963,
+          "recordedAt": "2026-10-10T08:55:05.707Z"
+        },
+        {
+          "sha256": "40038cfa1e8b51ef6a20f21bdb9310bb53a29ee5cb510f96910e4017af568def",
+          "kernelSha256": "35e87a35b0bcf0f0d5c39f6dcbd86d09abbbcf2bc37577b2cf7b922fe2509a80",
+          "bytes": 4826963,
+          "recordedAt": "2026-10-10T10:08:07.561Z"
+        },
+        {
+          "sha256": "6ffe791e93b2ddf37507c735d678dc5862b5aa294d4b46bb1bcb31bb3a58f978",
+          "kernelSha256": "08a91ba2ef1c47182ec973dc254720e296e86c7ea66a0110c6831b5253500bfe",
+          "bytes": 4828019,
+          "recordedAt": "2026-10-10T10:10:37.981Z"
+        },
+        {
+          "sha256": "4c2068534db2b6e6e37583e0f04961dc7455ad26065095af763a39c052876960",
+          "kernelSha256": "08a91ba2ef1c47182ec973dc254720e296e86c7ea66a0110c6831b5253500bfe",
+          "bytes": 4828391,
+          "recordedAt": "2026-10-10T10:26:29.802Z"
+        },
+        {
+          "sha256": "e0457c6f73f422b89cd86964916cdc64c9dcefcc436c806ff75e0abb9882fb4f",
+          "kernelSha256": "08a91ba2ef1c47182ec973dc254720e296e86c7ea66a0110c6831b5253500bfe",
+          "bytes": 4828391,
+          "recordedAt": "2026-10-10T10:43:25.251Z"
+        }
+      ]
+    },
+    {
+      "productVersion": "2.23.0",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "4e99093662d797ecba823e92823d352413e3bf2ca721257df4a255c045df1598",
+        "bytes": 4486221,
+        "productVersion": "2.23.0",
+        "source": "backup",
+        "path": "C:/Users/24844/AppData/Local/Programs/antigravity/resources/app.asar.bak",
+        "recordedAt": "2026-10-13T11:17:20.189Z"
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "void win.loadURL(newUrl);",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "void win.loadURL(url);",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": [
+        {
+          "sha256": "f4c9393ee2506f0c5f650cf95db5ee34a8706360403283edc8ad63311d736466",
+          "kernelSha256": "30fd2701199e4c35692e5e1042ef955cb5075b78f11d436c20d6e2fe0656ac02",
+          "bytes": 4837026,
+          "recordedAt": "2026-10-13T05:21:10.065Z"
+        },
+        {
+          "sha256": "6b6ba70eb98253cfcc16d82fd13b5a56edd95fca215028801a0f09e2a3555c46",
+          "kernelSha256": "40f0c9790ffa1b34b3739b19d02dc5ca7cb8ba116e8ecd8406907d1c5c03674a",
+          "bytes": 4837983,
+          "recordedAt": "2026-10-13T08:51:43.597Z"
+        },
+        {
+          "sha256": "8a9f908b2dee28181142900560732a678347d420dda6a3c19c0a241eb6f4a6a7",
+          "kernelSha256": "1d328d2fc41ffd2b248e92687472f7e61163f1ac3f0371a812825229d016ab16",
+          "bytes": 4838218,
+          "recordedAt": "2026-10-13T08:59:56.684Z"
+        },
+        {
+          "sha256": "0d3674f11a45b9784ae7f1b7ea74d549233bbae68fc5d4e2faa3e85dd452e9d0",
+          "kernelSha256": "0d33c740ffb4e455b60c3abb02937bebb7c0861d2556f52828e0a6813e000e71",
+          "bytes": 4840678,
+          "recordedAt": "2026-10-13T11:17:20.194Z"
+        }
+      ]
+    },
+    {
+      "productVersion": "2.23.1",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "b8ec3628df2a12ee9deac5dc06367f238065af146bfe6298fdad6db5f9790d9c",
+        "bytes": 4486221,
+        "productVersion": "2.23.1",
+        "source": "backup",
+        "path": "C:/Users/24844/AppData/Local/Programs/antigravity/resources/app.asar.bak",
+        "recordedAt": "2026-10-15T04:59:27.818Z"
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "void win.loadURL(newUrl);",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "void win.loadURL(url);",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": [
+        {
+          "sha256": "c401cebd9413230fff40488173d1b9a1f830d4ef2ef4e74bc411c832eef9b042",
+          "kernelSha256": "0d33c740ffb4e455b60c3abb02937bebb7c0861d2556f52828e0a6813e000e71",
+          "bytes": 4840678,
+          "recordedAt": "2026-10-15T04:43:28.939Z"
+        }
+      ],
+      "compatibility": {
+        "packageSignatureSha256": "4e94716a42bba8d0e5b13a6feba539c2b499df4bbcd124a170dde7189524dcc6",
+        "targetSha256": {
+          "dist/ipcHandlers.js": "0a58fe6eba5b985702d5f81ec18e8efd71a9aa017e250cc9446055d8040e9524",
+          "dist/main.js": "adf9f814ce9a7df067d7c226354f5b5c160797ed6aefc3e45c343d2f91af52f8",
+          "dist/utils.js": "6f01d746963c0cd964dbcb057ed34374c129c4381b5ebddd2509ca37b12519a7",
+          "dist/tray.js": "6c6b0968b45a1c7088e459657d57a9efd72d3733614349095f17b6ee94b47135",
+          "dist/ideInstall/wizard.js": "20814ba365ceb5f386afe856277f5dc85bf9db994d1a77579430f100f3725666",
+          "dist/provisionSplash.js": "737f40f02130440a9ec9a3fed83c2e62290029aece6d0ad558136fa510c45f35"
+        }
+      }
+    },
+    {
+      "productVersion": "2.24.0",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "bd10a0054ca3ad469142b2c2757566493ecc0afb934b9a61ce45d38a4d09316e",
+        "bytes": 4486221,
+        "productVersion": "2.24.0",
+        "source": "backup",
+        "path": "C:/Users/24844/AppData/Local/Programs/antigravity/resources/app.asar.bak",
+        "recordedAt": "2026-10-18T04:36:26.836Z"
+      },
+      "compatibility": {
+        "packageSignatureSha256": "4e94716a42bba8d0e5b13a6feba539c2b499df4bbcd124a170dde7189524dcc6",
+        "targetSha256": {
+          "dist/ipcHandlers.js": "0a58fe6eba5b985702d5f81ec18e8efd71a9aa017e250cc9446055d8040e9524",
+          "dist/main.js": "adf9f814ce9a7df067d7c226354f5b5c160797ed6aefc3e45c343d2f91af52f8",
+          "dist/utils.js": "6f01d746963c0cd964dbcb057ed34374c129c4381b5ebddd2509ca37b12519a7",
+          "dist/tray.js": "6c6b0968b45a1c7088e459657d57a9efd72d3733614349095f17b6ee94b47135",
+          "dist/ideInstall/wizard.js": "20814ba365ceb5f386afe856277f5dc85bf9db994d1a77579430f100f3725666",
+          "dist/provisionSplash.js": "737f40f02130440a9ec9a3fed83c2e62290029aece6d0ad558136fa510c45f35"
+        }
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "void win.loadURL(newUrl);",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "void win.loadURL(url);",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": [
+        {
+          "sha256": "cb3e7af1abe255ce38e977a2c0fe9a66f85bb8a45b3f16d4efdcdc349a818847",
+          "kernelSha256": "130006f6ea4cadf25543fc178ebcb9b84579e3ac6061c652f3b73ea1ab0a55da",
+          "bytes": 4847590,
+          "recordedAt": "2026-10-17T01:37:19.257Z"
+        },
+        {
+          "sha256": "c337cdd07439a08f92b2b736d3e0514b29c72d5c59c7d5b61d4d8666f3aa5c0e",
+          "kernelSha256": "b9fc4a8b402e12b4e390554edfd2a5a3e5cfe01b3fc5b64ec44ec595e13bcbeb",
+          "bytes": 4855094,
+          "recordedAt": "2026-10-17T07:59:28.299Z"
+        },
+        {
+          "sha256": "025ac3ba4d2f2d7f7e70844e0d2cb0def0ac1b50edfa81842259888467af5b46",
+          "kernelSha256": "46dc817912869c1eb5bf60db8b1a7a5ef02401529651c9bea59f6b25f508e2bc",
+          "bytes": 4867898,
+          "recordedAt": "2026-10-17T08:23:24.393Z"
+        },
+        {
+          "sha256": "06fced8ac9b317983daf829f1a83a8561558f96d0f8206ac3452c0f1165e477e",
+          "kernelSha256": "068045d681ab6ba942ffc19756b699d7ff9f8cb37ad5bae9c70511202fb4c2d2",
+          "bytes": 4868585,
+          "recordedAt": "2026-10-17T08:29:38.571Z"
+        },
+        {
+          "sha256": "f9ab0a77ef7cb523f248bd80e4d2d164eb37a01cd5a64816f558ce6d79be0b38",
+          "kernelSha256": "96359a8199c7e3b3c02789d10cf6babc3c5796e5b1dead62f7888aeabdf514db",
+          "bytes": 4809902,
+          "recordedAt": "2026-10-17T09:07:00.000Z"
+        },
+        {
+          "sha256": "242d4e7a0004ee3b21da7ab9d73a03a978ec31047b1d1ecda43b582e4fe86845",
+          "kernelSha256": "debb32118eb659ced2c053ce3c223efdd70b0d312dabb6308234b99ffbec1ed0",
+          "bytes": 4826815,
+          "recordedAt": "2026-10-17T09:18:50.326Z"
+        },
+        {
+          "sha256": "53f2a342d0f9d50b38c1af6a520e2e77534fcc7251d0e2d64c4322e89f2fd4e3",
+          "kernelSha256": "1e481f5c9ef0c34995fb286683e649b8495d52d98f248b016e641dd18817c105",
+          "bytes": 4847066,
+          "recordedAt": "2026-10-17T09:31:44.739Z"
+        },
+        {
+          "sha256": "3f2bbd0c488c9dbab00e1561dedf87738d8fe47cab8cd7caab8aa2339093cbcc",
+          "kernelSha256": "e5f966ffa7635d575cd7d7a39281c46fa65ecbcf85011987bd5954896a752ffa",
+          "bytes": 4862631,
+          "recordedAt": "2026-10-17T09:45:48.724Z"
+        },
+        {
+          "sha256": "867c5a21e9c0def221da1b6e70dcffd04a22cdbc4d1d75bd579d82c2b0fd8a92",
+          "kernelSha256": "ea6e188ebd6ad41cbb342dfd353f5752a317f04ea98e9fdd6bb8ccbe0c747f20",
+          "bytes": 4974808,
+          "recordedAt": "2026-10-17T10:06:04.794Z"
+        },
+        {
+          "sha256": "5d93123ac607aaa62083080a01394d3b8f4ce8c7ea2fecb96fbb5696dc6809b9",
+          "kernelSha256": "c46e905ca7e34a8a0227d0e47645124cedd1f0767592db4f34ecee75d39f4fa8",
+          "bytes": 4994266,
+          "recordedAt": "2026-10-17T12:10:44.979Z"
+        },
+        {
+          "sha256": "94ab960762483914c87c129115a3429d7e2e1b9ba07c865be9f680741ecfab62",
+          "kernelSha256": "85810ac87619252f31648b6c394488fe6f5bd4580ceeb1f7ee8ab962d98a9e52",
+          "bytes": 4994498,
+          "recordedAt": "2026-10-17T12:14:05.900Z"
+        },
+        {
+          "sha256": "dbd87852fbc8c34ad699e4373d089d6ab60f4e3ccfb1d71c71e0de8b5ee9e8c8",
+          "kernelSha256": "2b35998d8148b7de2c187a752da5c1cbe50fdd58704eb312d4827b8856dddf0e",
+          "bytes": 5061431,
+          "recordedAt": "2026-10-17T12:49:44.121Z"
+        },
+        {
+          "sha256": "7f022133999317ae609778bcd007a9932222c0f4a40bf28a4cd7738c3b3d68e2",
+          "kernelSha256": "ecd00e230254accb49249b0d0e696d5c183a81ee4070c24e7f26d33a682527bc",
+          "bytes": 5064515,
+          "recordedAt": "2026-10-17T12:54:20.824Z"
+        },
+        {
+          "sha256": "63f448f2c662f90a72ac4ff918695b5bd16d1a5f7a7bf80d168772dc46ffef54",
+          "kernelSha256": "d596f701c39ea01de3b71a273ddeead6248858676bc358d4de9a9adc7cdf46d0",
+          "bytes": 5092297,
+          "recordedAt": "2026-10-17T13:19:51.896Z"
+        },
+        {
+          "sha256": "08a8db97d9cc62b19b415eaa303414dcc0fd178f8431a491fb4000befa3df57e",
+          "kernelSha256": "c3df60295cf7335b837a9584f0b4392f4cad757fe1bf0e0a151f6bb1918063a3",
+          "bytes": 5092358,
+          "recordedAt": "2026-10-17T13:24:21.211Z"
+        },
+        {
+          "sha256": "95c135844037217d08f517c094a66b215fe0979a4605675429c6cdc8cb63e489",
+          "kernelSha256": "a179d0b983c8b15fd4303762709bc02a2408ca13144a6c3e45c622a2fbaa1723",
+          "bytes": 5079967,
+          "recordedAt": "2026-10-17T14:03:01.637Z"
+        },
+        {
+          "sha256": "203cb1df4f8c546b1525caf39f8fbb1404aaa9e0a397c700c18243fcdc81d48c",
+          "kernelSha256": "44ab3a5187059667129b8b85d8cf23256d86326d5b40bb7e246d2da0fdd60451",
+          "bytes": 5083254,
+          "recordedAt": "2026-10-17T14:11:28.689Z"
+        },
+        {
+          "sha256": "559774bbbb62adf0618a4f4981e6d43ebc53e8b1bc51e1cad428ef51e11951c0",
+          "kernelSha256": "a86d008a70a1d92a4fa764ad7c473dc14aca400f8de1422471fa084ec84594db",
+          "bytes": 5119604,
+          "recordedAt": "2026-10-17T14:32:25.297Z"
+        },
+        {
+          "sha256": "3888d2d577615cb9fc60d07328c3de16b65e7ebad3d86fd496ac2a063f92f456",
+          "kernelSha256": "aa9b8987ee6b02fa8b5c4e1cea13e6af131473dae11178c26b1780c92e88617b",
+          "bytes": 5122875,
+          "recordedAt": "2026-10-17T14:51:53.623Z"
+        },
+        {
+          "sha256": "f32283ca521d01a75bd108e12fe2dee7aa4b1547dc47e056e721a8a7f59589de",
+          "kernelSha256": "3bbcbe40e6cf611ac8b95e84ddb2c3532fb2c0d56c617ce73a028d258b730cb0",
+          "bytes": 5145665,
+          "recordedAt": "2026-10-17T15:06:48.425Z"
+        },
+        {
+          "sha256": "68f574bc73c472e6f853ebfdf214a5136efa86bc0f84aabf383faf7d5017e46e",
+          "kernelSha256": "8622df0b0ff529ad6072a4414b095da9ce3dd043baa69baf674fd5b8f96fef4d",
+          "bytes": 5142739,
+          "recordedAt": "2026-10-17T15:37:30.590Z"
+        },
+        {
+          "sha256": "5a2940ced8fc4cd46d22e184cfb4ec77bf10a0a909f3228ad0adeae72ff833ff",
+          "kernelSha256": "6a9266e76d03006c95b5221f4437e1418fe455d5e442f8eb5829bc865a618f3d",
+          "bytes": 5159011,
+          "recordedAt": "2026-10-17T16:02:45.348Z"
+        },
+        {
+          "sha256": "56ffc3b988986b3b57097716caa9c531e9a8ca2730b7e29b22617d641d16f91c",
+          "kernelSha256": "ff2ec514d66e681d0714273c632a05157d355ce26bfb9708bb9993d194e9e142",
+          "bytes": 5161064,
+          "recordedAt": "2026-10-17T16:06:18.531Z"
+        },
+        {
+          "sha256": "d2dd5745707cb873e88cfdbce7d071040343e4d0369d2adf44a99a8203881777",
+          "kernelSha256": "9a0f8fcb4f2bbe53539a8ab1b13ba79c65879353a26779b14108cace2e89045e",
+          "bytes": 5157302,
+          "recordedAt": "2026-10-18T01:42:23.075Z"
+        },
+        {
+          "sha256": "75a4b08f89772f3ddf8ec71e5840fc9daf5f00fd936db1d310d149a3112ce8f0",
+          "kernelSha256": "fe062de607efbecacfc2c425aa535ff43028a9dfb27930a7fef4a3762d90a3b5",
+          "bytes": 5166000,
+          "recordedAt": "2026-10-18T02:28:59.916Z"
+        },
+        {
+          "sha256": "fe3f2a3b552de0830cf76ced330bdb1e8712b11bfce9e840d42445a10d003518",
+          "kernelSha256": "9ff819409eb04b2c6c846d33341a26bbf0fafdac0b3a196ccd9f5cfaab05a875",
+          "bytes": 5166500,
+          "recordedAt": "2026-10-18T02:38:52.913Z"
+        },
+        {
+          "sha256": "129d6e263cabff08aadc941aeb0da3ca94cb27ce6998e74c381c16f320e41f86",
+          "kernelSha256": "f672ab7efeab29c0ffa308e641654833ae209df8ddb12c19352da392079c1027",
+          "bytes": 5166689,
+          "recordedAt": "2026-10-18T02:53:26.995Z"
+        },
+        {
+          "sha256": "ace271c24578122ec7aeec1e9a6bab9d235a20a07cda2c6b8c2fc2155e517a98",
+          "kernelSha256": "7a2bd82393c6beedfdbc2676c2c44563788e37d1307f378a0777112ad2fa62f5",
+          "bytes": 5283406,
+          "recordedAt": "2026-10-18T03:31:35.160Z"
+        },
+        {
+          "sha256": "5d2715e65e9fefe2c6ad8aacfc8ef563c5dd7830d7945d527c28eade0b79119c",
+          "kernelSha256": "d9c9f6a57c0f62718d23a4f2c130f4c23b3c52eb19a9fafe3073f05bcfea3664",
+          "bytes": 5693027,
+          "recordedAt": "2026-10-18T03:42:59.873Z"
+        },
+        {
+          "sha256": "7ee8f5776eb71d1d59b33a606be323ab7cf5e42f924004ea1f3a96bca6038af1",
+          "kernelSha256": "dd040e011067a5c4f82cc2a01811f6b019fc90593823a8670b539c548530002f",
+          "bytes": 5743304,
+          "recordedAt": "2026-10-18T04:36:26.847Z"
+        },
+        {
+          "sha256": "833d25ed1ef9dc114f401d270f76f6123823a96c4b3393c59292f3699dfdfc83",
+          "kernelSha256": "1605f16d79e67f0a8a22ea73a9d9653ca3852a8fb402dabc5478ec5c16724084",
+          "bytes": 5826957,
+          "recordedAt": "2026-10-18T15:51:45.584Z",
+          "note": "v57，与上一轮生产安装器隔离验证归档逐字节一致"
+        },
+        {
+          "sha256": "6c7769c04f180fe13ec03313b04c9c526370526c0bdf357efcb23ae46f202ad3",
+          "kernelSha256": "244e1373108fe734ec307905e2a2d004599852e4832eeb341412e095c88b3396",
+          "bytes": 7415926,
+          "recordedAt": "2026-10-19T01:29:22.668Z",
+          "note": "v58，与上一轮生产安装器隔离验证归档逐字节一致"
+        },
+        {
+          "sha256": "14e343ecfc9587079b60f656b0ce25a0bb53b7d64fe9e577034d8ea4972fbad5",
+          "kernelSha256": "662eab021d95193ffa3747431d7626849b920ee7a3bd91c19c1a45b79af8fc7f",
+          "bytes": 7467392,
+          "recordedAt": "2026-10-19T01:57:43.361Z",
+          "note": "v59，与生产安装器隔离验证归档逐字节一致"
+        },
+        {
+          "sha256": "fa00b1984dace07ce550573cf840953b30c86f35003e45378d44f51bc1164c3f",
+          "kernelSha256": "e7a430a16e35db8d073666792774801bd47bafba05a3edc882f745c466d2c42c",
+          "bytes": 7470854,
+          "recordedAt": "2026-10-19T02:24:42.000Z",
+          "note": "v60，与生产安装器隔离验证归档逐字节一致"
+        },
+        {
+          "sha256": "6c99553cf601d19115dde7167d1b0781d0fc7faa29a1cb358628ee9bb8612050",
+          "kernelSha256": "6410ef3f7c175800132bb9e4f570fdb6c09ac1a5f3e78ef0e51afbf2e4ae888a",
+          "bytes": 7495048,
+          "recordedAt": "2026-10-19T04:29:26.943Z"
+        },
+        {
+          "sha256": "97e2b875611c4c53b7e0d815eb7d854a2ba2a2d719f202aee76387cf5bb26c1c",
+          "kernelSha256": "7b7c1ad17bc22648b472b97943735263f58f7e77beb390e5aa45a48b123c8a9a",
+          "bytes": 7663011,
+          "recordedAt": "2026-10-19T13:05:57.713Z"
+        }
+      ]
+    },
+    {
+      "productVersion": "2.25.0",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "ad7fb1a177a11522490cba910c0970a117bec568cd9ad85233fa62873361ed05",
+        "bytes": 4502673,
+        "productVersion": "2.25.0",
+        "source": "target",
+        "path": "work/localization-v64/official-app.asar",
+        "recordedAt": "2026-10-21T18:33:42.419Z"
+      },
+      "compatibility": {
+        "packageSignatureSha256": "dd534ff5211df214041d89c743c21ce7cd3df62ec5ae26f7a71376a5ad1b67cf",
+        "targetSha256": {
+          "dist/ipcHandlers.js": "0a58fe6eba5b985702d5f81ec18e8efd71a9aa017e250cc9446055d8040e9524",
+          "dist/main.js": "afadfbb9c0880f081dd763caa2b9525b2590631ab8fd58cd82e2d67075df1a42",
+          "dist/utils.js": "6f01d746963c0cd964dbcb057ed34374c129c4381b5ebddd2509ca37b12519a7",
+          "dist/tray.js": "6c6b0968b45a1c7088e459657d57a9efd72d3733614349095f17b6ee94b47135",
+          "dist/ideInstall/wizard.js": "20814ba365ceb5f386afe856277f5dc85bf9db994d1a77579430f100f3725666",
+          "dist/provisionSplash.js": "737f40f02130440a9ec9a3fed83c2e62290029aece6d0ad558136fa510c45f35"
+        }
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "void win.loadURL(newUrl);",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "void win.loadURL(url);",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": [
+        {
+          "sha256": "b0e613e9046a0a0a3c9176b08ce5923844d3ba6a9b6a33184a9d515b192cf6d4",
+          "kernelSha256": "2aa9563f415648072c5390d596ee6bbba183905401699fffe0cff98fc60ff439",
+          "bytes": 7687581,
+          "recordedAt": "2026-10-21T18:35:56.064Z",
+          "note": "v64，生产安装器隔离验证归档"
+        },
+        {
+          "sha256": "900f47df6be21597d2ebd3c8d11a0e6b20d34f60d8b889971e4ebf8582594e96",
+          "kernelSha256": "3923a2fc54b411700437ab6ebf383c04bdd23efa081bd85bf4aae432a67c0ea9",
+          "bytes": 7694843,
+          "recordedAt": "2026-10-23T17:15:15.000Z",
+          "note": "v65，生产安装器隔离验证归档"
+        }
+      ]
+    },
+    {
+      "productVersion": "2.26.0",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "8ce27ff7c2defa10ed1ed2817288a61c546690f4cae1b1a8c91d4e69e0851e4d",
+        "bytes": 4387714,
+        "productVersion": "2.26.0",
+        "source": "backup",
+        "path": "work/v70/client/resources/app.asar.bak",
+        "recordedAt": "2026-10-26T21:58:35.444Z"
+      },
+      "compatibility": {
+        "packageSignatureSha256": "dd534ff5211df214041d89c743c21ce7cd3df62ec5ae26f7a71376a5ad1b67cf",
+        "targetSha256": {
+          "dist/ipcHandlers.js": "c9af195d82aba20300d48c763c002e277db226336e0529f2d9d26e64c5d7d078",
+          "dist/main.js": "66535c0baffe1c0e3a71e9980c198bceb746bdd733df3e528e2452574f2691d0",
+          "dist/utils.js": "38bfb7a46abb219ec4f0a76dbd2f79c0f0f9161181ea84ff6874bbefd5bb36fb",
+          "dist/tray.js": "6c6b0968b45a1c7088e459657d57a9efd72d3733614349095f17b6ee94b47135",
+          "dist/ideInstall/wizard.js": "20814ba365ceb5f386afe856277f5dc85bf9db994d1a77579430f100f3725666",
+          "dist/provisionSplash.js": "737f40f02130440a9ec9a3fed83c2e62290029aece6d0ad558136fa510c45f35"
+        }
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "void win.loadURL(newUrl);",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "void win.loadURL(url);",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": [
+        {
+          "sha256": "e3a2b6323b4f8f8a63524e38af2182deaaacea3d965e3732c7a51c5fde30dcbf",
+          "kernelSha256": "fc849bd3e90ba154402bdd62ac8ade5ddd4fac9ba82ae95417440a6f8186eb3b",
+          "bytes": 7597343,
+          "recordedAt": "2026-10-24T04:19:40.201Z"
+        },
+        {
+          "sha256": "cf9aa5de1f5b5b424116158cd2214d9d359f2a65f2a1fb7f84725fb437a95853",
+          "kernelSha256": "8bcf7a044d2b8a89ce07651df4f5209ff30bb3e131c204426691bb73240a8875",
+          "bytes": 7686187,
+          "recordedAt": "2026-10-26T18:19:22.872Z"
+        },
+        {
+          "sha256": "b679abd5f233fea23c140b0397115b86b07237633d03766923bbe4af8a5263a2",
+          "kernelSha256": "cfbfe2a8d4a9b6a56b4cbccccd4e108371728f8e6236371c5980aa24a8e27251",
+          "bytes": 7684863,
+          "recordedAt": "2026-10-26T18:19:23.314Z"
+        },
+        {
+          "sha256": "2d4efe9ad28e17d82908a58caf6c70d4ae48cbe98bac51aa51a2b9acb2bd6799",
+          "kernelSha256": "369edf10772ee7a6e5964942c6d639b45bdc647cd7d5097828bd160c2f96a97d",
+          "bytes": 7690935,
+          "recordedAt": "2026-10-26T21:58:35.460Z"
+        }
+      ]
+    },
+    {
+      "productVersion": "2.27.0",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "5ed34675d2d5e42f9bb1c0087b06d398c2e2eb052512ec1d0fefd6b71e2db807",
+        "bytes": 4560341,
+        "productVersion": "2.27.0",
+        "source": "target",
+        "path": "work/v71/client/resources/app.asar",
+        "recordedAt": "2026-10-28T00:00:00.000Z"
+      },
+      "compatibility": {
+        "packageSignatureSha256": "dd534ff5211df214041d89c743c21ce7cd3df62ec5ae26f7a71376a5ad1b67cf",
+        "targetSha256": {
+          "dist/ipcHandlers.js": "d66028b41ed56f66a56268e8c139039c0464f4eee56aca3b665476fc9e6d4f71",
+          "dist/main.js": "d3d46e516198f32a16b4cf53787693f76c692f1696cb64ab328c4737539fe501",
+          "dist/utils.js": "2f39dd7b944436bd5007297ccc15c42c897d8e6cecd5a0af93bdf6bfc1708b12",
+          "dist/tray.js": "6c6b0968b45a1c7088e459657d57a9efd72d3733614349095f17b6ee94b47135",
+          "dist/ideInstall/wizard.js": "20814ba365ceb5f386afe856277f5dc85bf9db994d1a77579430f100f3725666",
+          "dist/provisionSplash.js": "737f40f02130440a9ec9a3fed83c2e62290029aece6d0ad558136fa510c45f35"
+        }
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "void win.loadURL(newUrl);",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "void win.loadURL(url);",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": [
+        {
+          "sha256": "53ee3d03b18556c94cb8a9d992334370c8f7698a89934b9cc0d439a91a5e40b2",
+          "kernelSha256": "3768886ca4432af892b40c8840797e34bcd44a420ea4fa31021ad459449df53e",
+          "bytes": 7870754,
+          "recordedAt": "2026-10-28T00:00:00.000Z",
+          "note": "v71，生产安装器隔离验证归档（2.27.0 原版起点）"
+        }
+      ]
+    },
+    {
+      "productVersion": "2.28.0",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "4a145127f2fa419489701fd67415feb8667bb14a6f228231c48ebc02c26704b2",
+        "bytes": 4615355,
+        "productVersion": "2.28.0",
+        "source": "target",
+        "path": "work/v72/client/resources/app.asar",
+        "recordedAt": "2026-10-29T00:00:00.000Z"
+      },
+      "compatibility": {
+        "packageSignatureSha256": "dd534ff5211df214041d89c743c21ce7cd3df62ec5ae26f7a71376a5ad1b67cf",
+        "targetSha256": {
+          "dist/ipcHandlers.js": "3824070036fe6545bc18fc359d13457d25a7437ba0121a32e73036514de3d74a",
+          "dist/main.js": "66fa884c96dee5dd6a536711d35fc90fee853e9a2eede40fb4d1ab576e4ea50f",
+          "dist/utils.js": "2f39dd7b944436bd5007297ccc15c42c897d8e6cecd5a0af93bdf6bfc1708b12",
+          "dist/tray.js": "6c6b0968b45a1c7088e459657d57a9efd72d3733614349095f17b6ee94b47135",
+          "dist/ideInstall/wizard.js": "20814ba365ceb5f386afe856277f5dc85bf9db994d1a77579430f100f3725666",
+          "dist/provisionSplash.js": "737f40f02130440a9ec9a3fed83c2e62290029aece6d0ad558136fa510c45f35"
+        }
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "void win.loadURL(newUrl);",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "void win.loadURL(url);",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": [
+        {
+          "sha256": "711ce22fce4c59e5c54d666ade7407fe391203311dd28185a3b06b1ce9ca7680",
+          "kernelSha256": "bc41ae610641a25cc87adaab111cff44a48b611afce52c2f9db0bb60e2e5ac6e",
+          "bytes": 7932784,
+          "recordedAt": "2026-10-29T00:00:00.000Z",
+          "note": "v72（含实机审计修复轮），生产安装器隔离验证归档（2.28.0 原版起点）"
+        }
+      ]
+    },
+    {
+      "productVersion": "2.28.1",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "cec1039f841be1976dfeef6a9fdb6e71c6981e6857c222430105e3b6979612af",
+        "bytes": 4615355,
+        "productVersion": "2.28.1",
+        "source": "target",
+        "path": "work/v73/client/resources/app.asar",
+        "recordedAt": "2026-10-29T00:00:00.000Z"
+      },
+      "compatibility": {
+        "packageSignatureSha256": "dd534ff5211df214041d89c743c21ce7cd3df62ec5ae26f7a71376a5ad1b67cf",
+        "targetSha256": {
+          "dist/ipcHandlers.js": "3824070036fe6545bc18fc359d13457d25a7437ba0121a32e73036514de3d74a",
+          "dist/main.js": "66fa884c96dee5dd6a536711d35fc90fee853e9a2eede40fb4d1ab576e4ea50f",
+          "dist/utils.js": "2f39dd7b944436bd5007297ccc15c42c897d8e6cecd5a0af93bdf6bfc1708b12",
+          "dist/tray.js": "6c6b0968b45a1c7088e459657d57a9efd72d3733614349095f17b6ee94b47135",
+          "dist/ideInstall/wizard.js": "20814ba365ceb5f386afe856277f5dc85bf9db994d1a77579430f100f3725666",
+          "dist/provisionSplash.js": "737f40f02130440a9ec9a3fed83c2e62290029aece6d0ad558136fa510c45f35"
+        }
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "void win.loadURL(newUrl);",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "void win.loadURL(url);",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": [
+        {
+          "sha256": "bb42bac302cecaa6e32795c213100d26b57aa678ac8d1056c0b2af068044232f",
+          "kernelSha256": "2e9adf4cf979aa42cb544d0f7265da58a15c374f0607ee45df865d7b6cc261e7",
+          "bytes": 7932867,
+          "recordedAt": "2026-10-29T00:00:00.000Z",
+          "note": "v73，生产安装器隔离验证归档（2.28.1 原版起点）"
+        },
+        {
+          "sha256": "7f49b1e8d0ddfe2aeeac3d23061dada95220bd50b9a7d86677529d78c22eddde",
+          "kernelSha256": "bc41ae610641a25cc87adaab111cff44a48b611afce52c2f9db0bb60e2e5ac6e",
+          "bytes": 7932784,
+          "recordedAt": "2026-10-29T00:00:00.000Z",
+          "note": "v72，生产安装器隔离验证归档（2.28.1 原版起点；内核与 2.28.1 前身一致）"
+        }
+      ]
+    },
+    {
+      "productVersion": "2.28.2",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "046fa2ba9abe96bc915eb7ed12887c067396a8a12148842ab4f4e2cd05a68feb",
+        "bytes": 4615355,
+        "productVersion": "2.28.2",
+        "source": "target",
+        "path": "work/v74/client/resources/app.asar",
+        "recordedAt": "2026-10-30T00:00:00.000Z"
+      },
+      "compatibility": {
+        "packageSignatureSha256": "dd534ff5211df214041d89c743c21ce7cd3df62ec5ae26f7a71376a5ad1b67cf",
+        "targetSha256": {
+          "dist/ipcHandlers.js": "3824070036fe6545bc18fc359d13457d25a7437ba0121a32e73036514de3d74a",
+          "dist/main.js": "66fa884c96dee5dd6a536711d35fc90fee853e9a2eede40fb4d1ab576e4ea50f",
+          "dist/utils.js": "2f39dd7b944436bd5007297ccc15c42c897d8e6cecd5a0af93bdf6bfc1708b12",
+          "dist/tray.js": "6c6b0968b45a1c7088e459657d57a9efd72d3733614349095f17b6ee94b47135",
+          "dist/ideInstall/wizard.js": "20814ba365ceb5f386afe856277f5dc85bf9db994d1a77579430f100f3725666",
+          "dist/provisionSplash.js": "737f40f02130440a9ec9a3fed83c2e62290029aece6d0ad558136fa510c45f35"
+        }
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "void win.loadURL(newUrl);",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "void win.loadURL(url);",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": [
+        {
+          "sha256": "5015c267ceee5b2019b14bc1d293cf84bd3eab914603d24aee78b00a8aa5bdfa",
+          "kernelSha256": "2e9adf4cf979aa42cb544d0f7265da58a15c374f0607ee45df865d7b6cc261e7",
+          "bytes": 7932867,
+          "recordedAt": "2026-10-30T00:00:00.000Z",
+          "note": "v73，生产安装器隔离验证归档（2.28.2 原版起点；内核与 2.28.1 一致）"
+        },
+        {
+          "sha256": "d6487f2b0f884184cfcca4c205cbc88816e0d0897a441106e6e3394439d59468",
+          "kernelSha256": "65b8c02e14613dfde42b0659d230c3e2a50db90ddd84f6e7ec8e39a354b5b1c0",
+          "bytes": 7940964,
+          "recordedAt": "2026-11-02T00:00:00.000Z",
+          "note": "v73 + 天青蓝气泡外观（运行时+永久内嵌）；隔离验证归档（2.28.2 原版起点）"
+        },
+        {
+          "sha256": "d178097219ef43656137ed91c105b211d233abc24d0b377b3d8304bd26e33f84",
+          "kernelSha256": "23c8cc3e3b3e51e123d5f023092410a1242df289ada69f26c151b021dab5d927",
+          "bytes": 7954590,
+          "recordedAt": "2026-11-02T00:00:00.000Z",
+          "note": "v73 + 天青蓝气泡 + 内嵌统计状态条（随客户端启动自动显示）；隔离验证归档（2.28.2 原版起点）"
+        },
+        {
+          "sha256": "c1b41ae887f23137f1f6e5b42adf6fcfa3aef5255030a864c87346f2e4076e59",
+          "kernelSha256": "9da631222d8294b27a91f160ddbb029296fd5e80c04f6247be5a583492bc0d02",
+          "bytes": 7954350,
+          "recordedAt": "2026-11-02T00:00:00.000Z",
+          "note": "v73 + 天青蓝气泡 + 统计状态条（三行无黑底、默认精简、点击展开，随客户端启动自动显示）；客户端安装归档"
+        },
+        {
+          "sha256": "5f36bb00e75f0f0de03c68ba5eb511a89af0ddac0293b3dc4539342d1239dae0",
+          "kernelSha256": "c34f604cbf2e9812893b764114d0c4ba2f973ea2f57f82fe985a3b3d558b68b6",
+          "bytes": 7954460,
+          "recordedAt": "2026-11-02T00:00:00.000Z",
+          "note": "v73 + 天青蓝气泡 + 统计状态条（默认 DSH 排布：轮/步·tok/s│总tok·缓存命中│上下文%，三行无黑底展开）；客户端安装归档"
+        },
+        {
+          "sha256": "40f60cd837b6b3196d18ff8180e25dfd7e45bb380d8b84039a26a7be6fc1977c",
+          "kernelSha256": "e7d3e7d2a96ad103d8691f403ef5fbe799af7d791efd18399338ce3b23ed7751",
+          "bytes": 7954646,
+          "recordedAt": "2026-11-02T00:00:00.000Z",
+          "note": "v73 + 天青蓝气泡 + 统计状态条（默认 DSH 排布；展开为白色底板、4 列网格对齐）；客户端安装归档"
+        },
+        {
+          "sha256": "5143d3471e45217c727a9566cf652305805d7d80793ba993b8f0f0c79c84a93d",
+          "kernelSha256": "198a078d98ace75bc6d2c5712e08957025c2c2fb36985038846ccc8be575bb15",
+          "bytes": 7954747,
+          "recordedAt": "2026-11-02T00:00:00.000Z",
+          "note": "v73 + 天青蓝气泡 + 统计状态条（默认横跨占满输入栏空白；展开白底 4 列等分铺满整行）；客户端安装归档"
+        },
+        {
+          "sha256": "d41978f980d572811085ab6349ed63c26d1de18e5e117f6574a0ed35cf98a6c1",
+          "kernelSha256": "eba15259366be6f95457960182e0656ab38c14db60547c359e0789a27637eb3c",
+          "bytes": 7958479,
+          "recordedAt": "2026-11-02T00:00:00.000Z",
+          "note": "v73 + 天青蓝气泡 + 统计状态条（DSH 风格：底栏三段可点，分别弹出会话统计/Token 用量/上下文已用三张独立卡片，单色数值 + 上下文进度条）；客户端安装归档，与隔离验证归档逐字节一致"
+        },
+        {
+          "sha256": "3a12c86426a3f388c0047cf11d71adada76c4fb628d4e1022dd4ca5574b0738f",
+          "kernelSha256": "fc5ca0e2a51ef1145902d88e9635e756e0b0c471025ca71f7ead4befee290fdb",
+          "bytes": 7958382,
+          "recordedAt": "2026-11-02T00:00:00.000Z",
+          "note": "v73 + 天青蓝气泡 + 统计状态条（DSH 风格；底栏三段居中适度间隔、组内正常空格、数值常规字重；三卡各自独立弹出）；客户端安装归档，与隔离验证归档逐字节一致"
+        },
+        {
+          "sha256": "36c5c16a51da0194952bf7dfda489427a9f34b71ee673d32cfacfc8e67b3d5fa",
+          "kernelSha256": "b2d318fdf1b2c74b03a13240c155d085b1ea087193fab4d797eb6c1280d79610",
+          "bytes": 7959625,
+          "recordedAt": "2026-11-02T00:00:00.000Z",
+          "note": "v73 + 天青蓝气泡 + 统计状态条（DSH 风格最终版：底栏三段在模型与右侧控件之间的中间空白区居中，模型名保护不截断，数值常规字重；三卡各自独立弹出）；客户端安装归档，与隔离验证归档逐字节一致"
+        }
+      ]
+    },
+    {
+      "productVersion": "2.29.0",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "290e1b7a1caa430a0c5367c7b433e8d284e2ca5d0b305e91e5ce8ec926f43283",
+        "bytes": 4797365,
+        "productVersion": "2.29.0",
+        "source": "backup",
+        "path": "C:/Users/24844/AppData/Local/Programs/antigravity/resources/app.asar.bak",
+        "recordedAt": "2026-11-04T06:48:49.316Z"
+      },
+      "compatibility": {
+        "packageSignatureSha256": "dd534ff5211df214041d89c743c21ce7cd3df62ec5ae26f7a71376a5ad1b67cf",
+        "targetSha256": {
+          "dist/ipcHandlers.js": "584770318464da504dfbaa2add454eff55e70418c8b0550145c55d2cb79818bb",
+          "dist/main.js": "e5bf4ae92a586b222034c7de27e0e58dd8922deb0edc9649d290bc06182b2c6c",
+          "dist/utils.js": "277c626bedc704f12927eee26836350078835eb43ae1847cdc346b0be21b2d9d",
+          "dist/tray.js": "6c6b0968b45a1c7088e459657d57a9efd72d3733614349095f17b6ee94b47135",
+          "dist/ideInstall/wizard.js": "20814ba365ceb5f386afe856277f5dc85bf9db994d1a77579430f100f3725666",
+          "dist/provisionSplash.js": "737f40f02130440a9ec9a3fed83c2e62290029aece6d0ad558136fa510c45f35"
+        }
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "void win.loadURL(newUrl);",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "void win.loadURL(url);",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": [
+        {
+          "sha256": "a32e0d939b409c175ea35ba0de9a401ff473988149b2619de9ee985fadd7fc3f",
+          "kernelSha256": "910be17f191f478932a2f95d6407b2c5ea4b14a5a6b800d4dcbac5ec20c68a25",
+          "bytes": 8154056,
+          "recordedAt": "2026-11-04T04:30:20.343Z"
+        },
+        {
+          "sha256": "8e822fc8c55e0cbfbe8b1bee8724fb58d93bb68fb14a5062f993c893607389f0",
+          "kernelSha256": "84ef60b85e833ae625ee628ac41853b9b9d2f62306c31f8a84ce626bd721e7eb",
+          "bytes": 8154737,
+          "recordedAt": "2026-11-04T04:47:16.488Z"
+        },
+        {
+          "sha256": "779388c086d0ee98a25d1c83c1e225c364b2d9835e8165726d5f5760e930ee73",
+          "kernelSha256": "e40ea887c29ad9cfeac286af97aacc2c5a9968fdb9dc957d2d63f769c5eb5778",
+          "bytes": 8171777,
+          "recordedAt": "2026-11-04T05:04:17.719Z"
+        },
+        {
+          "sha256": "f775a0a4a40d70fe815582753a60cfb8c4adf39fd9e4f72ed89a7fcc9948c73e",
+          "kernelSha256": "e3ff463b75f0e1c5fd60b2f70fd8e22a97ca902d6a23782d908a3988e21ffb6a",
+          "bytes": 8450499,
+          "recordedAt": "2026-11-04T05:19:31.540Z"
+        },
+        {
+          "sha256": "568409e59ebba687c6a7357b766d0b687d932b8cc1a1aff4f117c28b151c5491",
+          "kernelSha256": "d48b2f5ddcbedd0fa1f83c1a6f9673b271d86cff68334b9204baed8a16d81313",
+          "bytes": 15501167,
+          "recordedAt": "2026-11-04T06:47:28.292Z"
+        },
+        {
+          "sha256": "7d6b2c744741429cccff93c591fde19fb5f74e2f6f4eeca5bfa867f8f5812167",
+          "kernelSha256": "0f29e10f2dddf38b1d29078c119de82ed5837ad693bfac10d965a1d5bacfbf99",
+          "bytes": 15502397,
+          "recordedAt": "2026-11-05T13:47:42.038Z"
+        }
+      ]
+    },
+    {
+      "productVersion": "2.30.0",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "00153a89ea4d870d192b7beacae2c26057fa6d698ab8ee777017105c582e60ee",
+        "bytes": 5242783,
+        "productVersion": "2.30.0",
+        "source": "current-unpatched",
+        "path": "C:/Users/24844/AppData/Local/Programs/antigravity/resources/app.asar",
+        "recordedAt": "2026-11-10T06:22:00.000Z"
+      },
+      "compatibility": {
+        "packageSignatureSha256": "dd534ff5211df214041d89c743c21ce7cd3df62ec5ae26f7a71376a5ad1b67cf",
+        "targetSha256": {
+          "dist/ipcHandlers.js": "b9acebf9800f4b28bb2d3324b6aecac84fa645677bb2fad0ef6092433799972a",
+          "dist/main.js": "0d297f7b38f73777e61fdcde103f026b1ae69af91e37edc937c9b37d5fe73d6e",
+          "dist/utils.js": "0c4d101773515c827dd91c3b60bdcc4a04591758bb9b4280c46350987c7d17dd",
+          "dist/tray.js": "6c6b0968b45a1c7088e459657d57a9efd72d3733614349095f17b6ee94b47135",
+          "dist/ideInstall/wizard.js": "20814ba365ceb5f386afe856277f5dc85bf9db994d1a77579430f100f3725666",
+          "dist/provisionSplash.js": "737f40f02130440a9ec9a3fed83c2e62290029aece6d0ad558136fa510c45f35"
+        }
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "void win.loadURL(newUrl);",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "void win.loadURL(url);",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": [
+        {
+          "sha256": "405f4fe7b178ec2ffb51b946789f2673c89a77b287652b66648b6014746153e7",
+          "kernelSha256": "584471f8e567f713796961f9c61779e09e068a74e1d41e098dc7b9b9e4519546",
+          "bytes": 15955974,
+          "recordedAt": "2026-11-10T06:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "productVersion": "2.31.0",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "03f3d09472c08a6225a6c2625d28839781c8e6596b8b6f57ff7ff5d575bdbbb4",
+        "bytes": 5274972,
+        "productVersion": "2.31.0",
+        "source": "current-unpatched",
+        "path": "C:/Users/24844/AppData/Local/Programs/antigravity/resources/app.asar",
+        "recordedAt": "2026-11-10T15:20:00.000Z"
+      },
+      "compatibility": {
+        "packageSignatureSha256": "dd534ff5211df214041d89c743c21ce7cd3df62ec5ae26f7a71376a5ad1b67cf",
+        "targetSha256": {
+          "dist/ipcHandlers.js": "e45b442a3e8a55e521ead048bb858a1bbe8c282e1a5f9d7fab9366b843a44ead",
+          "dist/main.js": "0d297f7b38f73777e61fdcde103f026b1ae69af91e37edc937c9b37d5fe73d6e",
+          "dist/utils.js": "0c4d101773515c827dd91c3b60bdcc4a04591758bb9b4280c46350987c7d17dd",
+          "dist/tray.js": "6c6b0968b45a1c7088e459657d57a9efd72d3733614349095f17b6ee94b47135",
+          "dist/ideInstall/wizard.js": "20814ba365ceb5f386afe856277f5dc85bf9db994d1a77579430f100f3725666",
+          "dist/provisionSplash.js": "737f40f02130440a9ec9a3fed83c2e62290029aece6d0ad558136fa510c45f35"
+        }
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "void win.loadURL(newUrl);",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "void win.loadURL(url);",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": [
+        {
+          "sha256": "1f09c0e656a68510a21ae30dc0f476271e2b34cf986af571bba37a7481a8f0db",
+          "kernelSha256": "2a94893bba58b182cc2191151fb8713f8c1b48fb569052f1930304c5238f8ef2",
+          "bytes": 15991515,
+          "recordedAt": "2026-11-10T15:44:00.000Z"
+        },
+        {
+          "sha256": "766777bfd05dcf418fa24fcf74ca3818cf08233cb138f5c21ae39fd05b2ec44f",
+          "kernelSha256": "aded25a07ed02a5b11bfe28f908e2d8a32c78dc4c201c0c70d445097a714e71e",
+          "bytes": 15994230,
+          "recordedAt": "2026-11-11T04:21:00.000Z"
+        },
+        {
+          "sha256": "8a79f7ac3b0673255674a1454a1f7126e123f6eb4c1c29aa058bbc905aadebea",
+          "kernelSha256": "835d53e03cc26c85b84a76b0a90a2e8d821c6929a8284a3338eb142b7daae9c0",
+          "bytes": 16074622,
+          "recordedAt": "2026-11-11T04:49:17.679Z"
+        },
+        {
+          "sha256": "503ca1be4e5a8bd5a393d82f60a934acb24b8afaf29ae68b8212c75400f55bcb",
+          "kernelSha256": "fe2220789e25d5a2334e09ea169aa0b1a6128a6f7fbc29d9f836375da7f23e55",
+          "bytes": 17272140,
+          "recordedAt": "2026-11-11T05:15:17.265Z"
+        },
+        {
+          "sha256": "ce312effd77755fe197856449b1b39f6593acaf9af6ae92dd3a595f4d506c32a",
+          "kernelSha256": "db94927ab595bc3abb91632c4abba6a318e3f3982141c2d93bce97bb41b13c9b",
+          "bytes": 17274209,
+          "recordedAt": "2026-11-11T05:30:03.085Z"
+        }
+      ]
+    },
+    {
+      "productVersion": "2.31.2",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "94452cf0ce71bb4c21cfbdd51b31c0c6404e7aeb99539bdecce8954175b9dbaf",
+        "bytes": 5274972,
+        "productVersion": "2.31.2",
+        "source": "backup",
+        "path": "C:/Users/24844/AppData/Local/Programs/antigravity/resources/app.asar.bak",
+        "recordedAt": "2026-11-12T13:12:59.029Z"
+      },
+      "compatibility": {
+        "packageSignatureSha256": "dd534ff5211df214041d89c743c21ce7cd3df62ec5ae26f7a71376a5ad1b67cf",
+        "targetSha256": {
+          "dist/ipcHandlers.js": "e45b442a3e8a55e521ead048bb858a1bbe8c282e1a5f9d7fab9366b843a44ead",
+          "dist/main.js": "0d297f7b38f73777e61fdcde103f026b1ae69af91e37edc937c9b37d5fe73d6e",
+          "dist/utils.js": "0c4d101773515c827dd91c3b60bdcc4a04591758bb9b4280c46350987c7d17dd",
+          "dist/tray.js": "6c6b0968b45a1c7088e459657d57a9efd72d3733614349095f17b6ee94b47135",
+          "dist/ideInstall/wizard.js": "20814ba365ceb5f386afe856277f5dc85bf9db994d1a77579430f100f3725666",
+          "dist/provisionSplash.js": "737f40f02130440a9ec9a3fed83c2e62290029aece6d0ad558136fa510c45f35"
+        }
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "void win.loadURL(newUrl);",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "void win.loadURL(url);",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": [
+        {
+          "sha256": "5a6c9cc0d12589bc40a74179ff645ab4a0a2580f26035fb0fd2fc1b2e1f2b6d4",
+          "kernelSha256": "db94927ab595bc3abb91632c4abba6a318e3f3982141c2d93bce97bb41b13c9b",
+          "bytes": 17274209,
+          "recordedAt": "2026-11-12T13:08:58.973Z"
+        },
+        {
+          "sha256": "02da254b5d594ea34c295863ae6d34258e6a277b74ee9f7215f93ca47b4127cd",
+          "kernelSha256": "026520bbc2702103310e58540ff14f23fe252896929a80c2230600f53691e538",
+          "bytes": 17255548,
+          "recordedAt": "2026-11-13T11:31:00.000Z"
+        }
+      ]
+    },
+    {
+      "productVersion": "2.32.1",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "5b493943e67e500638555315594d5b1acbc7a02e6dac3c786651921c1ee8519f",
+        "bytes": 5656861,
+        "productVersion": "2.32.1",
+        "source": "backup",
+        "path": "work/2-32-1-probe/client/resources/app.asar",
+        "recordedAt": "2026-11-14T11:38:41.327Z"
+      },
+      "compatibility": {
+        "packageSignatureSha256": "8ceef25e3a1bd928057c5907b5a057b99eedf0f6611fcbf5c9778171c1eea8a3",
+        "targetSha256": {
+          "dist/ipcHandlers.js": "6560bab35ffee59cacae6c24714b0817ced54c0c2940ab9ae460ee5daabf0820",
+          "dist/main.js": "b1d133d4aacd31170a23e277008f45b5d4bdc150ae44059a9d27059c8780cd62",
+          "dist/utils.js": "17879de917b8129ab7a4aa0c760d13f28c1afb1af44150f7f0950799e6af5d50",
+          "dist/tray.js": "6c6b0968b45a1c7088e459657d57a9efd72d3733614349095f17b6ee94b47135",
+          "dist/ideInstall/wizard.js": "20814ba365ceb5f386afe856277f5dc85bf9db994d1a77579430f100f3725666",
+          "dist/provisionSplash.js": "737f40f02130440a9ec9a3fed83c2e62290029aece6d0ad558136fa510c45f35",
+          "dist/remote/disconnectedPage.js": "01b291dabab1c50b0c11938f5a0b853a71db216a340e2e20a319a85d6ed5e251"
+        }
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "void win.loadURL(newUrl);",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "void win.loadURL(url);",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": [
+        {
+          "sha256": "4283f494c3b8a3aaeae603aea99e3b98b99f8044f6bac482eabba1a440f18cda",
+          "kernelSha256": "1830819d7ab1a5ce2485493c00822ae04ca3ad3bf18ffb067674dac396d60f34",
+          "bytes": 17645197,
+          "recordedAt": "2026-11-14T11:38:41.382Z"
+        },
+        {
+          "sha256": "e80b13336fac9b52bc8e8db38aa77bcd6b6840c08d582fa7fadd252997373002",
+          "kernelSha256": "ed87c3d8a7290667ca4a4fd389e08adcd28fbbee087ca7661e0890da5f09de73",
+          "bytes": 17647467,
+          "recordedAt": "2026-11-14T12:34:05.000Z"
+        }
+      ]
+    },
+    {
+      "productVersion": "2.32.2",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "056ba838faf9b75c1382a6a0ae003c4b051a3c3e50060a9e5b34987313492d77",
+        "bytes": 5656861,
+        "productVersion": "2.32.2",
+        "source": "backup",
+        "path": "work/2-32-2-probe/isolated/app.asar.bak",
+        "recordedAt": "2026-11-18T04:37:01.777Z"
+      },
+      "compatibility": {
+        "packageSignatureSha256": "8ceef25e3a1bd928057c5907b5a057b99eedf0f6611fcbf5c9778171c1eea8a3",
+        "targetSha256": {
+          "dist/ipcHandlers.js": "6560bab35ffee59cacae6c24714b0817ced54c0c2940ab9ae460ee5daabf0820",
+          "dist/main.js": "b1d133d4aacd31170a23e277008f45b5d4bdc150ae44059a9d27059c8780cd62",
+          "dist/utils.js": "17879de917b8129ab7a4aa0c760d13f28c1afb1af44150f7f0950799e6af5d50",
+          "dist/tray.js": "6c6b0968b45a1c7088e459657d57a9efd72d3733614349095f17b6ee94b47135",
+          "dist/ideInstall/wizard.js": "20814ba365ceb5f386afe856277f5dc85bf9db994d1a77579430f100f3725666",
+          "dist/provisionSplash.js": "737f40f02130440a9ec9a3fed83c2e62290029aece6d0ad558136fa510c45f35",
+          "dist/remote/disconnectedPage.js": "01b291dabab1c50b0c11938f5a0b853a71db216a340e2e20a319a85d6ed5e251"
+        }
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "void win.loadURL(newUrl);",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "void win.loadURL(url);",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": [
+        {
+          "sha256": "f53520fab5f21ca55e17823ae72ff8dff2017076abef7e70a39da8b3cb3c7824",
+          "kernelSha256": "ed87c3d8a7290667ca4a4fd389e08adcd28fbbee087ca7661e0890da5f09de73",
+          "bytes": 17647467,
+          "recordedAt": "2026-11-18T04:37:01.860Z"
+        }
+      ]
+    },
+    {
+      "productVersion": "2.33.0",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "b33c81600e82e65593aa8430ef01b37d6b28d9d98f0faf45e25957783b71e64b",
+        "bytes": 6473373,
+        "productVersion": "2.33.0",
+        "source": "backup",
+        "path": "work/2-33-0-probe/isolated/app.asar.bak",
+        "recordedAt": "2026-11-19T04:11:07.850Z"
+      },
+      "compatibility": {
+        "packageSignatureSha256": "e66275acc35179b0f73d6d0b6b33aa7e1fa4cd54e16938f400172de21b5c784e",
+        "targetSha256": {
+          "dist/ipcHandlers.js": "78c68796bf3a3a162aa2a9852e4fc534ae91a049fee72d5541cdb4e2b4efcfaa",
+          "dist/main.js": "fa6815255b385e59d67f91be9e695a54083613fb3821e0c207651f31b3511457",
+          "dist/utils.js": "68576e63765047faf7d7ecc6247fbae8d73f072aa32eddb19ce6311cccd29a6c",
+          "dist/tray.js": "6c6b0968b45a1c7088e459657d57a9efd72d3733614349095f17b6ee94b47135",
+          "dist/ideInstall/wizard.js": "20814ba365ceb5f386afe856277f5dc85bf9db994d1a77579430f100f3725666",
+          "dist/provisionSplash.js": "737f40f02130440a9ec9a3fed83c2e62290029aece6d0ad558136fa510c45f35",
+          "dist/remote/disconnectedPage.js": "b0548d60be0447b16a075d2dfa60352bb400cb0705119f68ebf9554c7289cdaf"
+        }
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "void win.loadURL(newUrl);",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "void win.loadURL(url);",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": [
+        {
+          "sha256": "fe110b0a64e23e20fabf5e2b415524d12da1abd1cafafdcc8617211ed8fbf049",
+          "kernelSha256": "ecc6737ad62cc70844fef9dffc7d81a6c7a9758145ae3647087c782b1b2aaa4b",
+          "bytes": 18473386,
+          "recordedAt": "2026-11-19T04:11:07.895Z"
+        }
+      ]
+    },
+    {
+      "productVersion": "2.34.0",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "8934adef0622c9271c92eea950a71848764a66f7b10023ccbd82e54b959adb0e",
+        "bytes": 6720053,
+        "productVersion": "2.34.0",
+        "source": "backup",
+        "path": "C:/Users/24844/AppData/Local/Programs/Antigravity/resources/app.asar.bak",
+        "recordedAt": "2026-11-21T23:30:54.754Z"
+      },
+      "compatibility": {
+        "packageSignatureSha256": "e66275acc35179b0f73d6d0b6b33aa7e1fa4cd54e16938f400172de21b5c784e",
+        "targetSha256": {
+          "dist/ipcHandlers.js": "a87ac1cd19ab946ccac8ed4c885db1057e897cc45fe4be97600912a89ea59a2e",
+          "dist/main.js": "383fcb66595c57b4d9efacdc7b11e3a2a334cb825b254d922cd4fe40455831bd",
+          "dist/utils.js": "b1a56e70e747389ee1143faba202ec4302fe6855cb77bc97d2c3a7fbbf372d1c",
+          "dist/tray.js": "6c6b0968b45a1c7088e459657d57a9efd72d3733614349095f17b6ee94b47135",
+          "dist/ideInstall/wizard.js": "20814ba365ceb5f386afe856277f5dc85bf9db994d1a77579430f100f3725666",
+          "dist/provisionSplash.js": "737f40f02130440a9ec9a3fed83c2e62290029aece6d0ad558136fa510c45f35",
+          "dist/remote/disconnectedPage.js": "b0548d60be0447b16a075d2dfa60352bb400cb0705119f68ebf9554c7289cdaf"
+        }
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "const electron_1 = require(\"electron\");",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "async function invokeWindowLoadUrl(win, url) {",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "    void loadHubWindowUrl(win, url, { skipBootstrapMint });\n    return win;\n",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": [
+        {
+          "sha256": "5cf0f4fa57d2743ccc1ed6f44fccf23c8c0aca158c9c892f850f78c0ebf9dbe9",
+          "kernelSha256": "8121596b37b8145bccd1f7de8387be35d367ecb624e841b0222adfc23068e7f8",
+          "bytes": 18727731,
+          "recordedAt": "2026-11-21T23:29:52.707Z"
+        }
+      ]
+    },
+    {
+      "productVersion": "2.35.0",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "99ff7f6cf1219f46c8437df65ca866e384836b5230adba8efd91b3152f823e15",
+        "bytes": 6729546,
+        "productVersion": "2.35.0",
+        "source": "backup",
+        "path": "work/2-35-0-probe/isolated/resources/app.asar.bak",
+        "recordedAt": "2026-11-24T02:13:34.911Z"
+      },
+      "compatibility": {
+        "packageSignatureSha256": "e66275acc35179b0f73d6d0b6b33aa7e1fa4cd54e16938f400172de21b5c784e",
+        "targetSha256": {
+          "dist/ipcHandlers.js": "cd1c04e713e7e55312b95a381f54b03706c549d3a893bfcc3d1d24b22a09f3bd",
+          "dist/main.js": "e4dd0d71d96f7fdcb5af5b86395cebac8d2367812604fa331429570a442fed69",
+          "dist/utils.js": "2caca4881cf1ea461bc67fbdde0d88240ae308a39c8e1744a9f6db1207ab8def",
+          "dist/tray.js": "6c6b0968b45a1c7088e459657d57a9efd72d3733614349095f17b6ee94b47135",
+          "dist/ideInstall/wizard.js": "20814ba365ceb5f386afe856277f5dc85bf9db994d1a77579430f100f3725666",
+          "dist/provisionSplash.js": "737f40f02130440a9ec9a3fed83c2e62290029aece6d0ad558136fa510c45f35",
+          "dist/remote/disconnectedPage.js": "b0548d60be0447b16a075d2dfa60352bb400cb0705119f68ebf9554c7289cdaf"
+        }
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "const electron_1 = require(\"electron\");",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "async function invokeWindowLoadUrl(win, url) {",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "    void loadHubWindowUrl(win, url, { skipBootstrapMint });\n    return win;\n",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": [
+        {
+          "sha256": "b97856d070916c090695a51274b88fa7afea56eb52947408b94c1b666c6e35c2",
+          "kernelSha256": "f48497d25d16d4065b8720320f4afc55cc3355be8806255cd4afae94f7dd2880",
+          "bytes": 18754860,
+          "recordedAt": "2026-11-24T02:13:34.939Z"
+        },
+        {
+          "sha256": "e57ac66a77c20731da5f623e812888c6d334d7ad0421f48805569a60d6ebf1ae",
+          "kernelSha256": "bc984ee6092e28ae6a4264e4cff0e68ba7d9aaacfb567010b2dd7912ab5d8033",
+          "bytes": 18755006,
+          "recordedAt": "2026-11-24T13:07:22.800491+00:00"
+        }
+      ]
+    },
+    {
+      "productVersion": "2.35.1",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "9f0aad7274795d7fbde04931d96b348dcfc5f3d81d7373e6b70aeb09307442df",
+        "bytes": 6729546,
+        "productVersion": "2.35.1",
+        "source": "backup",
+        "path": "work/2-35-1-probe/app.original.asar",
+        "recordedAt": "2026-11-25T04:02:11.106Z"
+      },
+      "compatibility": {
+        "packageSignatureSha256": "e66275acc35179b0f73d6d0b6b33aa7e1fa4cd54e16938f400172de21b5c784e",
+        "targetSha256": {
+          "dist/ipcHandlers.js": "cd1c04e713e7e55312b95a381f54b03706c549d3a893bfcc3d1d24b22a09f3bd",
+          "dist/main.js": "e4dd0d71d96f7fdcb5af5b86395cebac8d2367812604fa331429570a442fed69",
+          "dist/utils.js": "2caca4881cf1ea461bc67fbdde0d88240ae308a39c8e1744a9f6db1207ab8def",
+          "dist/tray.js": "6c6b0968b45a1c7088e459657d57a9efd72d3733614349095f17b6ee94b47135",
+          "dist/ideInstall/wizard.js": "20814ba365ceb5f386afe856277f5dc85bf9db994d1a77579430f100f3725666",
+          "dist/provisionSplash.js": "737f40f02130440a9ec9a3fed83c2e62290029aece6d0ad558136fa510c45f35",
+          "dist/remote/disconnectedPage.js": "b0548d60be0447b16a075d2dfa60352bb400cb0705119f68ebf9554c7289cdaf"
+        }
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "const electron_1 = require(\"electron\");",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "async function invokeWindowLoadUrl(win, url) {",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "    void loadHubWindowUrl(win, url, { skipBootstrapMint });\n    return win;\n",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": [
+        {
+          "sha256": "97ce25402615f7318d62f784d7f1be76a2b2ed3974a7983d44daf276d8abc4d5",
+          "kernelSha256": "bc984ee6092e28ae6a4264e4cff0e68ba7d9aaacfb567010b2dd7912ab5d8033",
+          "bytes": 18755006,
+          "recordedAt": "2026-11-25T04:02:11.134Z"
+        }
+      ]
+    },
+    {
+      "productVersion": "2.35.2",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "e057115571cf5085406d20f2427a5afac272b712ec84332c7157da0113d4b2d0",
+        "bytes": 6729546,
+        "productVersion": "2.35.2",
+        "source": "backup",
+        "path": "work/2-35-2-probe/pristine-2.35.2-app.asar",
+        "recordedAt": "2026-11-27T17:08:35.944Z"
+      },
+      "compatibility": {
+        "packageSignatureSha256": "e66275acc35179b0f73d6d0b6b33aa7e1fa4cd54e16938f400172de21b5c784e",
+        "targetSha256": {
+          "dist/ipcHandlers.js": "cd1c04e713e7e55312b95a381f54b03706c549d3a893bfcc3d1d24b22a09f3bd",
+          "dist/main.js": "e4dd0d71d96f7fdcb5af5b86395cebac8d2367812604fa331429570a442fed69",
+          "dist/utils.js": "2caca4881cf1ea461bc67fbdde0d88240ae308a39c8e1744a9f6db1207ab8def",
+          "dist/tray.js": "6c6b0968b45a1c7088e459657d57a9efd72d3733614349095f17b6ee94b47135",
+          "dist/ideInstall/wizard.js": "20814ba365ceb5f386afe856277f5dc85bf9db994d1a77579430f100f3725666",
+          "dist/provisionSplash.js": "737f40f02130440a9ec9a3fed83c2e62290029aece6d0ad558136fa510c45f35",
+          "dist/remote/disconnectedPage.js": "b0548d60be0447b16a075d2dfa60352bb400cb0705119f68ebf9554c7289cdaf"
+        }
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "const electron_1 = require(\"electron\");",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "async function invokeWindowLoadUrl(win, url) {",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "    void loadHubWindowUrl(win, url, { skipBootstrapMint });\n    return win;\n",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": [
+        {
+          "sha256": "c3b1d329056915644198d585ed1535275e7cc4229082c0a313c3b3f8770b1d16",
+          "kernelSha256": "372e1ed017380ec906d4a70aa9918c16a486d308c02f6a4a3da5e6e71d090868",
+          "bytes": 18755188,
+          "recordedAt": "2026-11-26T02:44:08.699Z"
+        },
+        {
+          "sha256": "5699922662b844e88b1605a460436321d00997eb5e3fe40ff5a8844d930b019c",
+          "kernelSha256": "5b35c712ea90aa0ebc2cba4b0bdadcd4fa12bc1023d65ac73e99d2f2aa620d38",
+          "bytes": 12001452,
+          "recordedAt": "2026-11-27T15:53:45.145Z"
+        },
+        {
+          "sha256": "8ee5db35a03a6628b5f105a8ef4e1636d6617711331e86bd452aa04d71ce5fc8",
+          "kernelSha256": "69a3240ddd93b11eed795aacc14513ffd86b8017828325198b398c270ea7e7c4",
+          "bytes": 12031460,
+          "recordedAt": "2026-11-27T16:03:28.497Z"
+        },
+        {
+          "sha256": "d7eaa8a2c83a3cb4760c3dc87dc290d4c76d943be7de85e53ce35e23c48a15a4",
+          "kernelSha256": "b617ad1f40d38d8d0f7a4c627cae0483dcf58f16f2a894b3914fc7ccbe85d0c4",
+          "bytes": 13566994,
+          "recordedAt": "2026-11-27T16:50:50.822Z"
+        },
+        {
+          "sha256": "0fa7977efdd2ab87ff25502abbc7e0b95cc50b09bc93946309dd78f8ffdc089d",
+          "kernelSha256": "153a104a39f91f09e96ed3411169555b4c70454b2f8c45cf4ded3b9d57748a8a",
+          "bytes": 13665487,
+          "recordedAt": "2026-11-27T17:08:35.963Z"
+        }
+      ]
+    },
+    {
+      "productVersion": "2.36.0",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "d2bc25eab00f2ff6f14395e45f13347eef605af5a63f28db7edbfd2ab42a7571",
+        "bytes": 6729546,
+        "productVersion": "2.36.0",
+        "source": "backup",
+        "path": "work/2-36-0-probe/pristine-2.36.0-app.asar",
+        "recordedAt": "2026-11-27T17:23:59.302Z"
+      },
+      "compatibility": {
+        "packageSignatureSha256": "e66275acc35179b0f73d6d0b6b33aa7e1fa4cd54e16938f400172de21b5c784e",
+        "targetSha256": {
+          "dist/ipcHandlers.js": "cd1c04e713e7e55312b95a381f54b03706c549d3a893bfcc3d1d24b22a09f3bd",
+          "dist/main.js": "e4dd0d71d96f7fdcb5af5b86395cebac8d2367812604fa331429570a442fed69",
+          "dist/utils.js": "2caca4881cf1ea461bc67fbdde0d88240ae308a39c8e1744a9f6db1207ab8def",
+          "dist/tray.js": "6c6b0968b45a1c7088e459657d57a9efd72d3733614349095f17b6ee94b47135",
+          "dist/ideInstall/wizard.js": "20814ba365ceb5f386afe856277f5dc85bf9db994d1a77579430f100f3725666",
+          "dist/provisionSplash.js": "737f40f02130440a9ec9a3fed83c2e62290029aece6d0ad558136fa510c45f35",
+          "dist/remote/disconnectedPage.js": "b0548d60be0447b16a075d2dfa60352bb400cb0705119f68ebf9554c7289cdaf"
+        }
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "const electron_1 = require(\"electron\");",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "async function invokeWindowLoadUrl(win, url) {",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "    void loadHubWindowUrl(win, url, { skipBootstrapMint });\n    return win;\n",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": [
+        {
+          "sha256": "ae2a9c1be92a254822c020da0f71dadb714cf14b8e1563159f5e791102e6a4bf",
+          "kernelSha256": "6704486c3661b7bbfd4360d41553757952226e20866c542399a1dcc2b54e5581",
+          "bytes": 13686061,
+          "recordedAt": "2026-11-27T17:23:59.319Z"
+        }
+      ]
+    },
+    {
+      "productVersion": "2.37.0",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "7781b2aa00300902a2a3e2e5f6722eedc32216c290f426b47b767c7ce8c08e5f",
+        "bytes": 6760065,
+        "productVersion": "2.37.0",
+        "source": "backup",
+        "path": "work/2-37-0-probe/app.asar",
+        "recordedAt": "2026-12-01T21:32:18.606Z"
+      },
+      "compatibility": {
+        "packageSignatureSha256": "e66275acc35179b0f73d6d0b6b33aa7e1fa4cd54e16938f400172de21b5c784e",
+        "targetSha256": {
+          "dist/ipcHandlers.js": "b54a145585faae9bd9cf6299ab02a7195f889e0f8f1c1e2f25c1d4de0ebf6c9c",
+          "dist/main.js": "051f574ae597d1a7927ac2b8815bb5b9cf2084878860ecc6236fd18d325b8876",
+          "dist/utils.js": "161ed3ca46b1728c5b27a8af5798c63dd4b09862e7575bad83111d01c56cee67",
+          "dist/tray.js": "6c6b0968b45a1c7088e459657d57a9efd72d3733614349095f17b6ee94b47135",
+          "dist/ideInstall/wizard.js": "20814ba365ceb5f386afe856277f5dc85bf9db994d1a77579430f100f3725666",
+          "dist/provisionSplash.js": "737f40f02130440a9ec9a3fed83c2e62290029aece6d0ad558136fa510c45f35",
+          "dist/remote/disconnectedPage.js": "b0548d60be0447b16a075d2dfa60352bb400cb0705119f68ebf9554c7289cdaf"
+        }
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "const electron_1 = require(\"electron\");",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "async function invokeWindowLoadUrl(win, url) {",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "    void loadHubWindowUrl(win, url, { skipBootstrapMint });\n    return win;\n",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": [
+        {
+          "sha256": "1975e062ce08ddadf5ddbe7b3df68bea74f345b837491ea93e49e57885252154",
+          "kernelSha256": "4dceacf69439d6b7c93cd824ffe460862084756a7659726ec74c76ed412e6f96",
+          "bytes": 13721630,
+          "recordedAt": "2026-12-01T21:32:18.635Z"
+        }
+      ]
+    },
+    {
+      "productVersion": "2.38.0",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "2c503f76478789fdb3eb6d50fbcaa679ce3ad953fe7ac2c08a93d368981ef192",
+        "bytes": 7237899,
+        "productVersion": "2.38.0",
+        "source": "backup",
+        "path": "work/2-38-0-probe/app.asar",
+        "recordedAt": "2026-12-04T01:43:00.936Z"
+      },
+      "compatibility": {
+        "packageSignatureSha256": "e66275acc35179b0f73d6d0b6b33aa7e1fa4cd54e16938f400172de21b5c784e",
+        "targetSha256": {
+          "dist/ipcHandlers.js": "8d9bbabdcb5132f73cc7925f3900123f4d7a4edd3a852bc8b3c0a489e4dc2f0e",
+          "dist/main.js": "3c9e29d53d8c9d9b89a212a415e99aa424a3edb9472a3ad2b13ab5a1b81e8fce",
+          "dist/utils.js": "161ed3ca46b1728c5b27a8af5798c63dd4b09862e7575bad83111d01c56cee67",
+          "dist/tray.js": "1ac8513d6ee3d8af94269227ec982509b2884ef1b021017dd34ae158a64b8fa2",
+          "dist/ideInstall/wizard.js": "20814ba365ceb5f386afe856277f5dc85bf9db994d1a77579430f100f3725666",
+          "dist/provisionSplash.js": "737f40f02130440a9ec9a3fed83c2e62290029aece6d0ad558136fa510c45f35",
+          "dist/remote/disconnectedPage.js": "b0548d60be0447b16a075d2dfa60352bb400cb0705119f68ebf9554c7289cdaf"
+        }
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "const electron_1 = require(\"electron\");",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "async function invokeWindowLoadUrl(win, url) {",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "    void loadHubWindowUrl(win, url, { skipBootstrapMint });\n    return win;\n",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": [
+        {
+          "sha256": "5474edb0b31ada4bdc9ad5f9e142bbb5361cd8afb9b41ad33b277779004ff1b2",
+          "kernelSha256": "44393526b8224d5141e655332bef894a934b6713c1a792c3241094314f7f5340",
+          "bytes": 14240767,
+          "recordedAt": "2026-12-04T01:43:00.955Z"
+        }
+      ]
+    },
+    {
+      "productVersion": "2.39.0",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "5648860bfb7c4ed5fca02c94a1f5bc3b373efd906c9b91f11eeab5b605610677",
+        "bytes": 7337891,
+        "productVersion": "2.39.0",
+        "source": "target",
+        "path": "work/2-39-0-probe/app.asar",
+        "recordedAt": "2026-12-08T19:33:37.089Z"
+      },
+      "compatibility": {
+        "packageSignatureSha256": "e66275acc35179b0f73d6d0b6b33aa7e1fa4cd54e16938f400172de21b5c784e",
+        "targetSha256": {
+          "dist/ipcHandlers.js": "f83c6ea1269f91eb33e6ee14e68bc7f215c69faf680756ce61d46458da3ab7f5",
+          "dist/main.js": "c0b6d617955c0c8d82649f5beb64b28f9fbed77ceae4cf82a85774bc30a752b1",
+          "dist/utils.js": "91d76c78d42efe3d35e6e4597086ea6bbc2a164e72139514c19ef2b0a068fd3f",
+          "dist/tray.js": "24454b511684dc98e141c2ad47ce843515dde13c902eb60b438d0f598ee19c4e",
+          "dist/ideInstall/wizard.js": "9881a74c466d9ad71dac6766ec32fa1e3193a40b8211482cf6db39f47409d34b",
+          "dist/provisionSplash.js": "737f40f02130440a9ec9a3fed83c2e62290029aece6d0ad558136fa510c45f35",
+          "dist/remote/disconnectedPage.js": "b0548d60be0447b16a075d2dfa60352bb400cb0705119f68ebf9554c7289cdaf"
+        }
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "const electron_1 = require(\"electron\");",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "async function invokeWindowLoadUrl(win, url) {",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "    void loadHubWindowUrl(win, url, { skipBootstrapMint });\n    return win;\n",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": []
+    }
+  ]
+}

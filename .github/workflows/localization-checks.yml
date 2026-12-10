@@ -1,0 +1,42 @@
+name: localization-checks
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup .NET 10
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Setup Node 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Install maintenance dependencies
+        run: npm ci
+
+      # Windows runner includes Chrome. Browser tests use isolated profiles and local fixtures.
+      - name: Current source and browser checks
+        shell: pwsh
+        run: ./scripts/check-current.ps1 -AsarPath '' -PristineAsarPath '' -ReportPath ./work/check-current-result.json
+
+      - name: Build manager (compile only)
+        shell: pwsh
+        run: dotnet build src/AntigravityZhManager/AntigravityZhManager.csproj -c Release
+
+      - name: Upload check result
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: check-current-result
+          path: work/check-current-result.json
+          if-no-files-found: warn

@@ -1,0 +1,8 @@
+{
+  "name": "antigravity-zh-maintenance",
+  "private": true,
+  "devDependencies": {
+    "acorn": "8.19.0",
+    "playwright": "1.65.1"
+  }
+}

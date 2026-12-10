@@ -1,0 +1,37 @@
+# Node maintenance dependencies
+node_modules/
+
+# .NET Build artifacts
+bin/
+obj/
+publish_compressed/
+publish/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Executables & Large Binaries — intentionally NOT tracked.
+# 发布用的 EXE / ZIP 只作为 GitHub Releases 附件分发，不进入 git 仓库（避免大二进制撑爆仓库）。
+*.exe
+*.dll
+*.pdb
+*.wasm
+*.tflite
+*.crx
+*.crdownload
+*.zip
+
+# Work and dump directories (contains upstream dumps & caches)
+work/
+
+# Research and history archives
+资料/
+
+# Local backups
+本机备份/
+
+# Release staging and archived packages (local only)
+dist/stage/
+dist/archive/
+dist/publish-out/

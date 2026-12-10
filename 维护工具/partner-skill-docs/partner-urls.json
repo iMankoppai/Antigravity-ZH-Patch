@@ -1,0 +1,392 @@
+[
+  {
+    "name": "adspirer-analytics",
+    "displayName": "Adspirer Marketing Analytics",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/adspirer-analytics/adspirer-analytics.zip?v=4d00688dc7aa"
+  },
+  {
+    "name": "atlassian-twg-cli",
+    "displayName": "Atlassian Teamwork Graph CLI",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/atlassian-twg-cli/atlassian-twg-cli.zip?v=5ab9bf1ee769"
+  },
+  {
+    "name": "auth0",
+    "displayName": "Auth0",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/auth0/auth0.zip?v=22b22b18f525"
+  },
+  {
+    "name": "base44",
+    "displayName": "Base44",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/base44/base44.zip?v=24596fb146e1"
+  },
+  {
+    "name": "betterstack",
+    "displayName": "Better Stack",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/betterstack/betterstack.zip?v=7b89c89c85b4"
+  },
+  {
+    "name": "browse",
+    "displayName": "Browserbase",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/browse/browse.zip?v=fa3fc51ede87"
+  },
+  {
+    "name": "canva",
+    "displayName": "Canva",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/canva/canva.zip?v=d5184bd0c780"
+  },
+  {
+    "name": "chemistry",
+    "displayName": "Chemistry",
+    "url": "https://www.gstatic.com/antigravity/plugins/chemistry/chemistry.zip?v=175e4c9d1853"
+  },
+  {
+    "name": "clerk",
+    "displayName": "Clerk",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/clerk/clerk.zip?v=2d781f2d7d49"
+  },
+  {
+    "name": "clickup",
+    "displayName": "ClickUp",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/clickup/clickup.zip?v=b5a91504e398"
+  },
+  {
+    "name": "cloudflare",
+    "displayName": "Cloudflare",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/cloudflare/cloudflare.zip?v=f6239419403b"
+  },
+  {
+    "name": "coderabbit",
+    "displayName": "CodeRabbit",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/coderabbit/coderabbit.zip?v=68b226da7bca"
+  },
+  {
+    "name": "context7",
+    "displayName": "Context7",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/context7/context7.zip?v=ca91052ba0ea"
+  },
+  {
+    "name": "crowdstrike",
+    "displayName": "CrowdStrike Falcon",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/crowdstrike/crowdstrike.zip?v=3c7d633a1815"
+  },
+  {
+    "name": "databricks",
+    "displayName": "Databricks",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/databricks/databricks.zip?v=39d3cf62103b"
+  },
+  {
+    "name": "datadog",
+    "displayName": "Datadog",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/datadog/datadog.zip?v=abcc2aa1beb3"
+  },
+  {
+    "name": "docusign",
+    "displayName": "Docusign",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/docusign/docusign.zip?v=a62207949383"
+  },
+  {
+    "name": "dropbox",
+    "displayName": "Dropbox",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/dropbox/dropbox.zip?v=affb3c5ac14a"
+  },
+  {
+    "name": "dynatrace",
+    "displayName": "Dynatrace",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/dynatrace/dynatrace.zip?v=7006727e1add"
+  },
+  {
+    "name": "egm",
+    "displayName": "Elephant-Goldfish Model",
+    "url": "https://www.gstatic.com/antigravity/plugins/egm/egm.zip?v=f9858ec7e8ec"
+  },
+  {
+    "name": "endor-labs-agent-kit",
+    "displayName": "Endor Labs Agent Kit",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/endor-labs-agent-kit/endor-labs-agent-kit.zip?v=e5743b55e5d8"
+  },
+  {
+    "name": "figma",
+    "displayName": "Figma",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/figma/figma.zip?v=eda3e0faf011"
+  },
+  {
+    "name": "genomics",
+    "displayName": "Genomics",
+    "url": "https://www.gstatic.com/antigravity/plugins/genomics/genomics.zip?v=921f54e7bc0d"
+  },
+  {
+    "name": "grafana-cloud-mcp",
+    "displayName": "Grafana Cloud",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/grafana-cloud-mcp/grafana-cloud-mcp.zip?v=0af4b92da0a7"
+  },
+  {
+    "name": "harness-antigravity",
+    "displayName": "Harness",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/harness-antigravity/harness-antigravity.zip?v=25281ecbe14a"
+  },
+  {
+    "name": "incident-io",
+    "displayName": "incident.io",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/incident-io/incident-io.zip?v=f40e643a3e43"
+  },
+  {
+    "name": "intercom",
+    "displayName": "Intercom",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/intercom/intercom.zip?v=77840658831c"
+  },
+  {
+    "name": "keenable",
+    "displayName": "Keenable",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/keenable/keenable.zip?v=2af3767170eb"
+  },
+  {
+    "name": "keenable-select",
+    "displayName": "Keenable SELECT",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/keenable-select/keenable-select.zip?v=ba4f0fea50ed"
+  },
+  {
+    "name": "kling-ai",
+    "displayName": "Kling AI",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/kling-ai/kling-ai.zip?v=893a08a0234f"
+  },
+  {
+    "name": "leapwork-play",
+    "displayName": "Leapwork Play",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/leapwork-play/leapwork-play.zip?v=02683de7d4b7"
+  },
+  {
+    "name": "levels-fyi",
+    "displayName": "Levels.fyi",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/levels-fyi/levels-fyi.zip?v=e6815098ef1f"
+  },
+  {
+    "name": "linear",
+    "displayName": "Linear",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/linear/linear.zip?v=bf9894077b66"
+  },
+  {
+    "name": "mass-spectrometry",
+    "displayName": "Mass Spectrometry",
+    "url": "https://www.gstatic.com/antigravity/plugins/mass-spectrometry/mass-spectrometry.zip?v=8910ec819320"
+  },
+  {
+    "name": "meshy",
+    "displayName": "Meshy",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/meshy/meshy.zip?v=aca37aae5d50"
+  },
+  {
+    "name": "mobbin",
+    "displayName": "Mobbin",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/mobbin/mobbin.zip?v=1fa61fa14167"
+  },
+  {
+    "name": "monday",
+    "displayName": "monday.com",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/monday/monday.zip?v=c9dab041b545"
+  },
+  {
+    "name": "mongodb-atlas",
+    "displayName": "MongoDB Atlas (Managed MCP)",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/mongodb-atlas/mongodb-atlas.zip?v=71d6795c737a"
+  },
+  {
+    "name": "mumo",
+    "displayName": "mumo",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/mumo/mumo.zip?v=f4e2e0450f75"
+  },
+  {
+    "name": "n8n-skills",
+    "displayName": "n8n",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/n8n-skills/n8n-skills.zip?v=ab274b3239a2"
+  },
+  {
+    "name": "netlify",
+    "displayName": "Netlify",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/netlify/netlify.zip?v=9f32127c4e46"
+  },
+  {
+    "name": "notion",
+    "displayName": "Notion",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/notion/notion.zip?v=02ec706931c6"
+  },
+  {
+    "name": "pandadoc",
+    "displayName": "PandaDoc",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/pandadoc/pandadoc.zip?v=76fa97c0310f"
+  },
+  {
+    "name": "parallel",
+    "displayName": "Parallel",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/parallel/parallel.zip?v=2621a96bf6af"
+  },
+  {
+    "name": "ping-identity-pingone",
+    "displayName": "PingOne",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/ping-identity-pingone/ping-identity-pingone.zip?v=d31c46b1e7ef"
+  },
+  {
+    "name": "postman",
+    "displayName": "Postman",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/postman/postman.zip?v=04e227c3d551"
+  },
+  {
+    "name": "qodo",
+    "displayName": "Qodo",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/qodo/qodo.zip?v=add4d6d42120"
+  },
+  {
+    "name": "railway",
+    "displayName": "Railway",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/railway/railway.zip?v=6ba9a946a432"
+  },
+  {
+    "name": "robotics",
+    "displayName": "Robotics",
+    "url": "https://www.gstatic.com/antigravity/plugins/robotics/robotics.zip?v=6d381e98d83d"
+  },
+  {
+    "name": "scandit-sdk",
+    "displayName": "Scandit SDK",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/scandit-sdk/scandit-sdk.zip?v=e3f470eb1613"
+  },
+  {
+    "name": "science-overview",
+    "displayName": "Science Overview",
+    "url": "https://www.gstatic.com/antigravity/plugins/science-overview/science-overview.zip?v=f9c7c3a395b4"
+  },
+  {
+    "name": "scientific-literature",
+    "displayName": "Scientific Literature",
+    "url": "https://www.gstatic.com/antigravity/plugins/scientific-literature/scientific-literature.zip?v=85db62fd9859"
+  },
+  {
+    "name": "scriptivox",
+    "displayName": "Scriptivox",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/scriptivox/scriptivox.zip?v=bef8bcb39bdd"
+  },
+  {
+    "name": "semrush",
+    "displayName": "Semrush",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/semrush/semrush.zip?v=9cbd544d1b55"
+  },
+  {
+    "name": "sentinelone-purple-mcp",
+    "displayName": "SentinelOne Purple AI",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/sentinelone-purple-mcp/sentinelone-purple-mcp.zip?v=d1e84232cc55"
+  },
+  {
+    "name": "sentry",
+    "displayName": "Sentry",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/sentry/sentry.zip?v=e52b8aa0e92d"
+  },
+  {
+    "name": "soc",
+    "displayName": "Exabeam Agentic SOC",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/soc/soc.zip?v=96d6a0123f26"
+  },
+  {
+    "name": "sonarqube",
+    "displayName": "sonarqube",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/sonarqube/sonarqube.zip?v=2b343118b22e"
+  },
+  {
+    "name": "stripe",
+    "displayName": "Stripe",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/stripe/stripe.zip?v=41152adff4b5"
+  },
+  {
+    "name": "structural-biology",
+    "displayName": "Structural Biology",
+    "url": "https://www.gstatic.com/antigravity/plugins/structural-biology/structural-biology.zip?v=10a1ec33ed6c"
+  },
+  {
+    "name": "supabase",
+    "displayName": "Supabase",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/supabase/supabase.zip?v=2cdc4ff956fe"
+  },
+  {
+    "name": "superpowers",
+    "displayName": "Superpowers",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/superpowers/superpowers.zip?v=ab5c1d956072"
+  },
+  {
+    "name": "tavily",
+    "displayName": "Tavily",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/tavily/tavily.zip?v=23ab0ad44e3a"
+  },
+  {
+    "name": "testmu-ai",
+    "displayName": "TestMu AI",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/testmu-ai/testmu-ai.zip?v=d7e54031dba2"
+  },
+  {
+    "name": "trello",
+    "displayName": "Trello",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/trello/trello.zip?v=44ce00aa753d"
+  },
+  {
+    "name": "unity",
+    "displayName": "Unity",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/unity/unity.zip?v=75fc8e52aec6"
+  },
+  {
+    "name": "vercel-plugin",
+    "displayName": "Vercel",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/vercel-plugin/vercel-plugin.zip?v=700d4dd4a5f8"
+  },
+  {
+    "name": "virustotal",
+    "displayName": "VirusTotal",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/virustotal/virustotal.zip?v=76f5bcaab9ba"
+  },
+  {
+    "name": "whywontai",
+    "displayName": "Why Won't AI",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/whywontai/whywontai.zip?v=af70fdbc9901"
+  },
+  {
+    "name": "wispr-flow",
+    "displayName": "Wispr Flow",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/wispr-flow/wispr-flow.zip?v=adfed78a363e"
+  },
+  {
+    "name": "wix",
+    "displayName": "Wix",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/wix/wix.zip?v=16c6892ea0d5"
+  },
+  {
+    "name": "wordpress",
+    "displayName": "WordPress",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/wordpress/wordpress.zip?v=77d7e88a0103"
+  },
+  {
+    "name": "zapier",
+    "displayName": "Zapier",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/zapier/zapier.zip?v=19c1d1062ae0"
+  },
+  {
+    "name": "zoho-bigin",
+    "displayName": "Bigin",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/zoho-bigin/zoho-bigin.zip?v=a75864783663"
+  },
+  {
+    "name": "zoho-crm-plugin",
+    "displayName": "Zoho CRM",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/zoho-crm-plugin/zoho-crm-plugin.zip?v=f5e139c16191"
+  },
+  {
+    "name": "zoho-desk-antigravity",
+    "displayName": "Zoho Desk",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/zoho-desk-antigravity/zoho-desk-antigravity.zip?v=96e6a7ec01bc"
+  },
+  {
+    "name": "zoho-projects",
+    "displayName": "Zoho Projects",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/zoho-projects/zoho-projects.zip?v=bfc56cc8a39d"
+  },
+  {
+    "name": "zohobooks-antigravity",
+    "displayName": "Zoho Books",
+    "url": "https://www.gstatic.com/antigravity/plugins-partners/zohobooks-antigravity/zohobooks-antigravity.zip?v=217529416994"
+  }
+]
