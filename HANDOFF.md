@@ -115,7 +115,7 @@ npm ci
 3. 用 `node scripts/release.js --exe <候选目录>/AntigravityZhManager.exe` 打包。脚本验证 ZIP 的 CRC、文件集合与 EXE 字节，生成校验清单和元数据，再替换 `dist/` 中的发布包并保留旧包归档。
 4. 用同一份候选 EXE 更新根目录的 `AntigravityZhManager.exe`。直接运行会打开管理器，带 `--zh-session` 运行会启动随 Antigravity 退出的临时汉化会话。
 5. `version-consistency` + `release-consistency` 门禁全绿后提交。
-6. GitHub：`gh release create vX.Y.Z --title ... --notes-file ... --latest` 带四个资产；上传失败按第 6 节第 6 条分步重试。发布后更新 `当前状态.json` 的版本、哈希、验证结果和 `released` 状态，再补一次提交。
+6. GitHub：`gh release create vX.Y.Z --title ... --notes-file ... --latest` 带四个资产；上传失败按第 6 节第 6 条分步重试。发布后更新 `当前状态.json` 的版本、哈希、验证结果和 `released` 状态，再补一次提交。**注意：用户端【检查更新】只认 GitHub Release、不认 `git push`；完整条件与排障见 [`docs/发布与自更新说明.md`](docs/发布与自更新说明.md)。**
 7. 收尾清理：删除编译缓存（`bin/obj`）、`dist/archive`、旧 publish 与重复 bundle。
 
 ## 8. 文档地图
@@ -126,6 +126,7 @@ npm ci
 | `HANDOFF.md`（本文件） | 接手人 | 现状、playbook、踩坑 |
 | `docs/项目维护与交付指导书.md` | 维护者（规范） | 流程规范与发布判定标准 |
 | `docs/维护执行清单.md` | 维护者 | 每次修改/发布的勾选清单 |
+| `docs/发布与自更新说明.md` | 维护者 | 「检查更新」/发布：为什么推送≠发布、怎样发 Release 才让用户端检测到更新 |
 | `docs/汉化范围说明-哪些不翻译.md` | 所有人 | 什么故意不翻、为什么 |
 | `docs/新版汉化适配.md` | 用户 | 官方更新后的恢复指南与小版本兼容说明 |
 | `docs/现场验收清单.md` | 维护者 | 需人工在真实客户端验收的项 |
