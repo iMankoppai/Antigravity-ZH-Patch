@@ -461,11 +461,16 @@ namespace AntigravityZhManager.Services
                 // main.js/utils.js 的 loadURL 挂点，因此单独注入。
                 if (!wizardJs.Contains("zh-bundle.js"))
                 {
-                    wizardJs = wizardJs.Replace(
-                        "        void wizardWindow.loadURL(`data:text/html;charset=utf-8,${encodeURIComponent(html)}`);",
-                        "        try { require('../zh-bundle.js').attach(wizardWindow, 'data:text/html;charset=utf-8,'); } catch(e){ console.error('ZH attach error', e); }\n" +
-                        "        void wizardWindow.loadURL(`data:text/html;charset=utf-8,${encodeURIComponent(html)}`);"
-                    );
+                    const string wizardAttachLine = "        try { require('../zh-bundle.js').attach(wizardWindow, 'data:text/html;charset=utf-8,'); } catch(e){ console.error('ZH attach error', e); }\n";
+                    const string wizardLoadOld = "        void wizardWindow.loadURL(`data:text/html;charset=utf-8,${encodeURIComponent(html)}`);";
+                    // 2.40.0：官方把 loadURL 拆成多行并在参数前加入 eslint 注释，改用多行整段锚点匹配。
+                    const string wizardLoadNew = "        void wizardWindow.loadURL(\n" +
+                        "        // eslint-disable-next-line no-restricted-syntax -- frameless install wizard modal with its own close button\n" +
+                        "        `data:text/html;charset=utf-8,${encodeURIComponent(html)}`);";
+                    if (wizardJs.Contains(wizardLoadOld))
+                        wizardJs = wizardJs.Replace(wizardLoadOld, wizardAttachLine + wizardLoadOld);
+                    else if (wizardJs.Contains(wizardLoadNew))
+                        wizardJs = wizardJs.Replace(wizardLoadNew, wizardAttachLine + wizardLoadNew);
                 }
 
                 // WSL provisioning owns a separate data: window. Attach before

@@ -37,7 +37,10 @@ const required = [
     "function formatRunningAgentsLabel(count) {\n    return ((count > 0 ? `${count}` : 'No') +\n        ' agent' +\n        (count === 1 ? '' : 's') +\n        ' running');\n}",
     "        if (countItem) {\n            countItem.label =\n                (count > 0 ? `${count}` : 'No') +\n                    ' agent' +\n                    (count === 1 ? '' : 's') +\n                    ' running';\n            tray.setContextMenu(contextMenu);\n",
   ], 1, ['formatRunningAgentsLabel', 'countItem', 'running']],
-  ['dist/ideInstall/wizard.js', '首次运行向导', ['        void wizardWindow.loadURL(`data:text/html;charset=utf-8,${encodeURIComponent(html)}`);'], 1, ['wizardWindow.loadURL', 'data:text/html']],
+  ['dist/ideInstall/wizard.js', '首次运行向导', [
+    '        void wizardWindow.loadURL(\n        // eslint-disable-next-line no-restricted-syntax -- frameless install wizard modal with its own close button\n        `data:text/html;charset=utf-8,${encodeURIComponent(html)}`);',
+    '        void wizardWindow.loadURL(`data:text/html;charset=utf-8,${encodeURIComponent(html)}`);',
+  ], 1, ['wizardWindow.loadURL', 'data:text/html']],
 ];
 
 // 锚点失配时按语义关键词提取目标文件中最接近的候选行与上下文，加速新版适配定位。

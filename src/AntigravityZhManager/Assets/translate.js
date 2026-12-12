@@ -1,5 +1,5 @@
 (() => {
-  const patchVersion = 92;
+  const patchVersion = 93;
   const skillDetails = window.__antigravityZhSkillDetails || { documents: [], translations: {} };
   const detailDocuments = [...skillDetails.documents, ...(skillDetails.additionalDocuments || []), ...(skillDetails.builtinDocuments || [])];
   const detailDocsByHid = new Map();
@@ -752,6 +752,30 @@
       return (m[2] ? `${active}和 ${m[2]} 个已归档对话` : active) + (m[3] ? '。' : '');
     }],
     [/^(\d+)\s+archived\s+conversations?(\.)?$/i, (m) => `${m[1]} 个已归档对话${m[2] ? '。' : ''}`],
+    // 2.40.0 新增：内置浏览器标签页/共享控制、Swarm 看板、项目邀请、附加问题、
+    // 思考强度与模型选择、排队消息重排、插件/自定义项同步、额度与语音听写等动态模板。
+    [/^Rewind to before (.+)$/, m => `回退到 ${m[1]} 之前`],
+    [/^Scroll to Bottom \((\d+) unread\)$/, m => `滚动到底部（${m[1]} 条未读）`],
+    [/^Pages load without iframe restrictions\. Take control at any time to pause the agent, or open a (.+) tab when a site needs your personal sign-in or security key\.$/, m => `页面加载不受 iframe 限制。你随时可以接管以暂停智能体，或当某网站需要你的个人登录或安全密钥时，打开一个${m[1]}标签页。`],
+    [/^Blocked or slow to embed\. Open it in (.+) instead\.$/, m => `嵌入受阻或过慢。请改为在 ${m[1]} 中打开。`],
+    [/^Open it in (.+) instead\.$/, m => `请改为在 ${m[1]} 中打开。`],
+    [/^(Starting|Started) (.+), Watch live$/, m => `${m[1] === 'Starting' ? '正在启动' : '已启动'} ${m[2]}，观看直播`],
+    [/^Cancel sending message: (.+)$/, m => `取消发送消息：${m[1]}`],
+    [/^Choose model for (.+)$/, m => `为 ${m[1]} 选择模型`],
+    [/^Models for (.+)$/, m => `${m[1]} 的模型`],
+    [/^Thinking effort for (.+)$/, m => `${m[1]} 的思考强度`],
+    [/^Back to modes, choose model for (.+)$/, m => `返回模式，为 ${m[1]} 选择模型`],
+    [/^Out of quota · resets in (.+)$/, m => `额度已用尽 · ${m[1]} 后重置`],
+    [/^Moved queued message to position (\d+) of (\d+)$/, m => `已将排队消息移至第 ${m[1]} 位（共 ${m[2]} 位）`],
+    [/^Reorder: (.+)$/, m => `重新排序：${m[1]}`],
+    [/^Connected "([^"]+)"\. Please continue\.$/, m => `已连接“${m[1]}”。请继续。`],
+    [/^Added "([^"]+)"\. Please continue\.$/, m => `已添加“${m[1]}”。请继续。`],
+    [/^(Accept|Decline) invitation to (.+)$/, m => `${m[1] === 'Accept' ? '接受' : '拒绝'}向 ${m[2]} 发出的邀请`],
+    [/^Declined invite to (.+)$/, m => `已拒绝向 ${m[1]} 发出的邀请`],
+    [/^Failed to (accept|decline) invitation\.$/, m => `${m[1] === 'accept' ? '接受' : '拒绝'}邀请失败。`],
+    [/^(\d+) project invitations?$/, m => `${m[1]} 个项目邀请`],
+    [/^(\d+) invites?$/, m => `${m[1]} 个邀请`],
+    [/^(.+), review project invitations$/, m => `${m[1]}，查看项目邀请`],
     // 通用兜底：界面文案 + 快捷键/计数括号。官方大量提示把快捷键或数量写在括号里
     // （Clear search (Esc)、Reset zoom (0)、Select Environment (Ctrl+.)、Tool Calls (5)…）；
     // 词典里通常只有不带括号的文案，这里保留括号内容、只翻译已知文案。

@@ -1,8 +1,8 @@
 {
   "project": "Antigravity-ZH",
-  "version": "1.0.0",
-  "adaptedAppVersion": "2.39.0",
-  "termsCount": 9730,
+  "version": "1.0.1",
+  "adaptedAppVersion": "2.40.0",
+  "termsCount": 9805,
   "architecture": "C# .NET 10 WPF Single-File Self-Contained EXE",
   "cleanMode": true,
   "zeroExternalFolder": true,
@@ -10,20 +10,20 @@
   "sourcePath": "src/AntigravityZhManager",
   "installDir": "C:/Users/24844/AppData/Local/Programs/antigravity",
   "officialBackup": "C:\\Users\\24844\\AppData\\Local\\Programs\\antigravity\\resources\\app.asar.bak",
-  "officialAsarSha256": "5648860bfb7c4ed5fca02c94a1f5bc3b373efd906c9b91f11eeab5b605610677",
-  "installedAsarSha256": "5648860bfb7c4ed5fca02c94a1f5bc3b373efd906c9b91f11eeab5b605610677",
+  "officialAsarSha256": "2b9919d7afadf9209fecbdff9ec967cd601a68fc562a14521ad866a99270e396",
+  "installedAsarSha256": "2b9919d7afadf9209fecbdff9ec967cd601a68fc562a14521ad866a99270e396",
   "isolatedAsarSha256": null,
-  "isolatedAsarNote": "2.39.0 隔离适配产物（引擎安装演习：官方原版 7,337,891 字节 → 补丁版 14,401,488 字节，回读校验通过）；内核 v92 / 9,728 词条 / 907 静态词条 + 23 动态模板。",
+  "isolatedAsarNote": "2.40.0 隔离适配产物（引擎安装演习：官方原版 7,635,095 字节 → 补丁版 14,708,295 字节，回读校验通过）；内核 v93 / 9,805 词条 / 80 静态词条 + 23 动态模板。",
   "installedKernelSha256": null,
-  "managerExeSha256": "DA44ABA27576DE8093431945A3F7E46575807D192C99E20800EBAF47D4731813",
-  "managerExeNote": "v1.0.0 本地适配构建（内嵌最终内核 v92，含消息元数据补译：时间行/You said/Agent said/步骤计数）。已替换根目录 EXE 并重启管理器；旧构建备份于 work/backup/。",
-  "releaseZip": "dist/Antigravity-ZH-1.0.0-Windows-x64.zip",
-  "releaseZipSha256": "2111D55E75507367BBA40D81E0AA971AFAE04FA3F6013A5C9AEC23D87CFAFE77",
-  "publishedInfo": "v1.0.0 已发布 GitHub Release（https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/tag/v1.0.0）。根目录 EXE 与 dist 发布包均已更新为 v1.0.0。",
-  "updatedAt": "2026-12-10T15:40:23.902Z",
-  "patchVersion": 92,
+  "managerExeSha256": "4654028246EFEA74B5FE8C194B53275026F7F6E7E2E2AEC10B366AE68C00DAE4",
+  "managerExeNote": "v1.0.1 发布构建（内嵌最终内核 v93 / 9,805 词条）：适配 Antigravity 2.40.0，含内置浏览器标签页/共享控制、Swarm 看板、项目邀请、附加问题、思考强度与模型选择、排队消息重排、插件/自定义项同步、组织策略与远程智能体限制、语音听写与音频转写提示等补译。根目录 EXE 与 dist 发布包均为 v1.0.1。",
+  "releaseZip": "dist/Antigravity-ZH-1.0.1-Windows-x64.zip",
+  "releaseZipSha256": "DEC4556B2422F4F60CD3B22D1841F90C11E770FE5D4E9B1B412FFEF59C24BA13",
+  "publishedInfo": "v1.0.1 已发布 GitHub Release（https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/tag/v1.0.1），资产：Antigravity-ZH-1.0.1-Windows-x64.zip、AntigravityZhManager.exe、SHA256SUMS.txt、release-metadata.json。根目录 EXE 与 dist 发布包均已更新为 v1.0.1。",
+  "updatedAt": "2026-12-12T05:55:05.864Z",
+  "patchVersion": 93,
   "installedPatchVersion": null,
-  "releaseUrl": null,
+  "releaseUrl": "https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/tag/v1.0.1",
   "trayIcon": {
     "palette": "violet-purple",
     "bitDepth": 32,
@@ -83,11 +83,11 @@
     "note": "默认采用零改包 CDP 自动附着（含窗口内原生右键菜单首项分隔线/子菜单递归与项目名防误翻、天青蓝气泡同步、大 DOM 页面 10 秒等待、手动恢复英文暂停保护、一键带 --remote-debugging-port=0 启动）；托盘采用原生 Win32 Shell_NotifyIconW 并在「检查更新」前提供持久化「最小化到托盘」滑动开关；ASAR 永久安装作为备用模式完整保留。"
   },
   "localOnly": true,
-  "sourceKernelSha256": "9ef66648fd0c5c2f992d5615026e1c4b9174b719f872f133b45849ef0611e688",
+  "sourceKernelSha256": "3d469645f66ce8787a185b2c590bbffc773b650df82f91672586687e578b14f0",
   "permanentInstallPending": false,
   "installedDiskPatchVersion": null,
-  "pendingRelease": true,
-  "nextAction": "内核 v92 最终版（9,730 词条）已适配 Antigravity 2.39.0，全量门禁 44/44、引擎测试全绿，2.39.0 基线已登记；管理器已替换为内嵌 v92 的新构建并重启（旧构建备份于 work/backup/）。补译了消息操作行时间、You said/Agent said、N/N steps。当前 Antigravity 客户端未运行，待你下次带 CDP 启动后自动注入 v92。",
+  "pendingRelease": false,
+  "nextAction": "v1.0.1 已发布。管理器内嵌内核 v93（9,805 词条）适配 Antigravity 2.40.0；用户端「检查更新」可获取新 EXE。免改包 CDP 模式下带 CDP 启动客户端即自动注入 v93；深层界面文案按 docs/现场验收清单.md 实机抽验。",
   "skillBody": {
     "implemented": true,
     "source": "skill-details.json additionalDocuments (partner skill body renderedHtml)",
@@ -102,57 +102,56 @@
   },
   "historyArchives": [],
   "activeMode": "cdp-auto-attach",
-  "managerExeBytes": 74329870,
+  "managerExeBytes": 74337605,
   "managerCandidateExe": {
     "path": "AntigravityZhManager.exe",
-    "sha256": "9901E543ADDAB3D518FEE32F752F272C00A97DAC2FDB5A731BFD95DA529BFCDD",
-    "bytes": 74329870,
+    "sha256": "4654028246EFEA74B5FE8C194B53275026F7F6E7E2E2AEC10B366AE68C00DAE4",
+    "bytes": 74337605,
     "promoted": true,
-    "buildDir": "work/2-39-0-probe/publish-239",
+    "buildDir": "work/2-40-0-probe/publish-101",
     "backups": [
-      "work/backup/AntigravityZhManager-v91-9bdd6505.exe",
-      "work/backup/AntigravityZhManager-v92-48a12188.exe"
+      "work/backup/AntigravityZhManager-v92-DA44ABA2.exe"
     ],
-    "note": "最终构建：内核 v92 / 9,730 词条；已替换根 EXE 并重启管理器。"
+    "note": "最终发布构建：内核 v93 / 9,805 词条，适配 2.40.0；已替换根 EXE 并随 v1.0.1 Release 发布。"
   },
-  "v92Verification": {
+  "v93Verification": {
     "performed": true,
-    "checkedAt": "2026-12-08T19:48:11.376Z",
-    "clientVersion": "2.39.0",
-    "patchVersion": 92,
-    "termsCount": 9730,
-    "newDictionaryEntries": 909,
+    "checkedAt": "2026-12-12T05:49:18.991Z",
+    "clientVersion": "2.40.0",
+    "patchVersion": 93,
+    "termsCount": 9805,
+    "newDictionaryEntries": 75,
     "newDynamicRules": 23,
     "kind": "main-and-renderer-feature-update",
-    "pristineAsarSha256": "5648860bfb7c4ed5fca02c94a1f5bc3b373efd906c9b91f11eeab5b605610677",
-    "pristineBytes": 7337891,
-    "rendererSha256": "e7d4992fa2388334a410049d29fc81c5bde46bfb22c9da3bbec53568c87b51a0",
-    "rendererBytes": 14302368,
-    "bundleSha256": "9ef66648fd0c5c2f992d5615026e1c4b9174b719f872f133b45849ef0611e688",
-    "bundleBytes": 7061430,
-    "isolatedBytes": 14402159,
+    "pristineAsarSha256": "2b9919d7afadf9209fecbdff9ec967cd601a68fc562a14521ad866a99270e396",
+    "pristineBytes": 7635095,
+    "rendererSha256": "a6b3efbc4b393dcf85219a31d66e27cedc233cfc83312e1e9765db76b4fb37e8",
+    "rendererBytes": 14326953,
+    "bundleSha256": "3d469645f66ce8787a185b2c590bbffc773b650df82f91672586687e578b14f0",
+    "bundleBytes": 7070362,
+    "isolatedBytes": 14708295,
     "requiredChecks": 44,
     "failed": 0,
     "skipped": 0,
     "engineTests": 41,
     "anchorsAllPass": true,
     "audit": {
-      "mainProcess": "2.38.0→2.39.0 逐文件差分：新增 2 个模块（dist/computer/fgStage.js、icon.ico unpacked），改动 33 个（computer/computerActuator/desktopHost/webviewBrowser/windowState/remote/settingsService/constants 等），删除 0，未变 1,159；18 个锚点中仅 dist/tray.js 2 个因重构失配（插入位置改 offset+position、运行计数抽成 formatRunningAgentsLabel），其余 16 个恰好命中。",
-      "renderer": "renderer main.js 13,801,621→14,302,368 字节（sha 5c455c02…→e7d4992f…）；新增字面量 2,314 个（1,036 项候选），移除 640 个；覆盖团队智能体侧边栏、线程路由与探测、电脑操控工作流确认与应用权限、语音速度、关联产物溢出、Best of N/VCS 克隆、内置浏览器 HID/USB/串口权限、远程插件默认账户、搜索匹配计数等。"
+      "mainProcess": "官方更新整体替换 app.asar 并删除 app.asar.bak，未能取得 2.39.0 原版归档做逐模块差分；改用 18 个注入锚点对 2.40.0 原版全量校验：17 个恰好命中，dist/ideInstall/wizard.js 因官方把 loadURL 拆成多行并加入 eslint 注释而失配，已在 AsarCleanPatcher.cs 与 scripts/lib/client-anchors.cjs 增加多行兜底锚点，复验 18/18。2.40.0 package.json 的 name/main/dependencies 未变（PackageSignature 与 2.39.0 相同），但 ipcHandlers/main/utils/wizard/provisionSplash/disconnectedPage 模块哈希均变化，属真实功能更新。",
+      "renderer": "renderer main.js 14,302,368→14,326,953 字节（sha e7d4992f…→a6b3efbc…）；新增字面量 810 个、移除 1,624 个；界面候选 122 条，最终净新增 75 条词条 + 23 条动态模板，覆盖内置浏览器标签页/共享控制、Swarm 看板、项目邀请、附加问题、思考强度/模型选择、排队消息重排、插件与自定义项同步、组织策略/远程智能体限制、语音听写与音频转写等。"
     },
-    "liveProbe": "CDP 实机 v92（9,730 条）生效；live-scan 当前界面 0 项界面漏译（仅身份/内容节点）。实机插入验证：10m ago→10 分钟前、just now→刚刚、4/4 steps→4/4 步、You said→你说、Agent said→智能体说，且消息正文英文保持原样。",
-    "released": false,
-    "metadataChromeFix": true
+    "liveProbe": "本机免改包 CDP 模式：引擎安装演习已证明 2.40.0 原版可被完整打补丁（7,635,095→14,708,295 回读通过）；运行中客户端为 WebContentsView，无 CDP page target，agent 环境无法直接读取 DOM，实机界面需用户启动带 CDP 客户端后由管理器自动注入 v93 并按现场验收清单抽验。",
+    "wizardAnchorFix": true,
+    "released": true
   },
-  "adaptation239": {
-    "rendererSha256": "e7d4992fa2388334a410049d29fc81c5bde46bfb22c9da3bbec53568c87b51a0",
-    "diff": "work/2-39-0-probe/client-update-diff.json",
-    "stringDelta": "+2,314 / -640（1,036 候选 → 909 条新词条 + 24 条动态规则；含消息元数据补译）",
+  "adaptation240": {
+    "rendererSha256": "a6b3efbc4b393dcf85219a31d66e27cedc233cfc83312e1e9765db76b4fb37e8",
+    "diff": "work/2-40-0-probe/renderer-diff.json",
+    "stringDelta": "+810 / −1,624（122 条界面候选 → 75 条新词条 + 23 条动态模板）",
     "liveAcceptance": [
-      "v92 / 9,730 条热注入生效（管理器自动附着）",
-      "当前界面 0 项界面漏译",
-      "消息操作行时间/sr-only 角色标签/步骤计数已中文化，正文英文受保护"
+      "内核 v93 / 9,805 词条已构建，bundle sha 3d469645…",
+      "引擎安装演习：2.40.0 原版 7,635,095 → 补丁版 14,708,295，回读逐字节校验通过",
+      "全量门禁 44/44 全绿（0 失败 0 跳过），含 41 项兼容修复 + 17 项自动附着 + 进程守卫 + 自更新"
     ],
-    "anchorChange": "dist/tray.js 托盘插入（offset+position）与运行计数（formatRunningAgentsLabel）2 个锚点重构"
+    "anchorChange": "dist/ideInstall/wizard.js 首次运行向导 loadURL 多行化（新增 eslint 注释），已在补丁器与锚点清单增加多行兜底"
   }
 }

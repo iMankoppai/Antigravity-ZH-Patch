@@ -2354,6 +2354,77 @@
       ],
       "missingTargets": [],
       "knownPatchedSha256": []
+    },
+    {
+      "productVersion": "2.40.0",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "2b9919d7afadf9209fecbdff9ec967cd601a68fc562a14521ad866a99270e396",
+        "bytes": 7635095,
+        "productVersion": "2.40.0",
+        "source": "target",
+        "path": "work/2-40-0-probe/app.asar",
+        "recordedAt": "2026-12-12T05:43:14.261Z"
+      },
+      "compatibility": {
+        "packageSignatureSha256": "e66275acc35179b0f73d6d0b6b33aa7e1fa4cd54e16938f400172de21b5c784e",
+        "targetSha256": {
+          "dist/ipcHandlers.js": "c6224d76fdfd3971201de9e55330f3d3876b8cdf7a018edbee1356e748ade6a2",
+          "dist/main.js": "501f72c42ed4438672feeec9c0c60943cfc9d8b4960b915ee49dcbc56e9bcd1d",
+          "dist/utils.js": "aaa5f250ad2ba4e40098f8f31605c3d3b40a4123cdf59ce504af476a88c9e51d",
+          "dist/tray.js": "24454b511684dc98e141c2ad47ce843515dde13c902eb60b438d0f598ee19c4e",
+          "dist/ideInstall/wizard.js": "73f83f8724973fdba615840ff91a576bba3dd0d0c6a4adbfbfb498e05c75e89a",
+          "dist/provisionSplash.js": "920010a228d15c2742251b9a4ae077ba7ac6865092a9fc3c5966f9a28df38831",
+          "dist/remote/disconnectedPage.js": "b0040ddd61aa4968f8409a15431574517cb49170eecc41ae2664e08f81c5d911"
+        }
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "const electron_1 = require(\"electron\");",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "async function invokeWindowLoadUrl(win, url) {",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "    void loadHubWindowUrl(win, url, { skipBootstrapMint });\n    return win;\n",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": []
     }
   ]
 }
