@@ -1,6 +1,6 @@
 # Antigravity 中文汉化管理器
 
-![Version](https://img.shields.io/badge/Version-v1.0.1-blue.svg)
+![Version](https://img.shields.io/badge/Version-v1.0.2-blue.svg)
 ![Antigravity](https://img.shields.io/badge/Antigravity-2.40.0-4285F4.svg)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078D6.svg)
 [![Framework](https://img.shields.io/badge/.NET-10.0%20WPF-512BD4.svg)](https://dotnet.microsoft.com/)
@@ -9,13 +9,13 @@
 
 Google Antigravity 官方 Windows 客户端的专属汉化与原生体验管理工具。默认推荐 **免改包 CDP 自动附着**（零文件修改、不碰 `app.asar`、覆盖窗口原生右键菜单与天青蓝气泡、支持一键带调试端口启动），同时完整保留 **纯净 ASAR 永久固化安装** 作为备用模式。
 
-> **当前版本 v1.0.1（汉化内核 v93）适配 Google Antigravity 2.40.0（Windows x64）。** 界面词条 **9,805 条**，并含 17 个官方核心插件 140 份技能正文、9 份内置技能正文、6 份规则／智能体详情、**77 个扩展插件 928 篇技能正文**以及 **56 篇插件详情页概览 `README.md` 整篇汉化**（共 1,138 篇正文）。管理端采用浅色冰蓝极简 UI，并以普通用户权限（`asInvoker`）运行免 UAC 弹窗。
+> **当前版本 v1.0.2（汉化内核 v94）适配 Google Antigravity 2.40.0（Windows x64）。** 界面词条 **9,805 条**，并含 17 个官方核心插件 140 份技能正文、9 份内置技能正文、6 份规则／智能体详情、**77 个扩展插件 928 篇技能正文**以及 **56 篇插件详情页概览 `README.md` 整篇汉化**（共 1,138 篇正文）。管理端采用浅色冰蓝极简 UI，并以普通用户权限（`asInvoker`）运行免 UAC 弹窗。
 
 ---
 
 ## ⬇️ 下载最新版
 
-前往 **[Releases](https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/latest)** 下载 `Antigravity-ZH-1.0.1-Windows-x64.zip`，解压后双击 `AntigravityZhManager.exe` 即可使用（单文件、免安装、普通用户权限运行，无 UAC 弹窗）。校验值见同页 `SHA256SUMS.txt`。
+前往 **[Releases](https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/latest)** 下载 `Antigravity-ZH-1.0.2-Windows-x64.zip`，解压后双击 `AntigravityZhManager.exe` 即可使用（单文件、免安装、普通用户权限运行，无 UAC 弹窗）。校验值见同页 `SHA256SUMS.txt`。
 
 ---
 
@@ -95,7 +95,7 @@ Antigravity ZH/
 
 ### 技术规格
 - **适配软件**：**Google Antigravity 2.40.0**（Windows x64）
-- **汉化内核**：v93（词条 9,805 条，技能与概览正文 1,138 篇，Brotli 压缩按需懒加载）
+- **汉化内核**：v94（词条 9,805 条，技能与概览正文 1,138 篇，Brotli 压缩按需懒加载）
 - **词库规模**：全量深度精校词库（涵盖核心 UI、系统菜单、原生文件对话框、SSH 远程管理、工作状态、插件市场与主题设置）
 - **技术实现**：C# .NET 10 纯 WPF 单文件（无 WinForms 依赖）+ 原生 Win32 `Shell_NotifyIconW` 托盘服务 + CDP WebSocket 自动附着注入 + ASAR 虚拟模块字节级封包（备用）+ 安装目录进程树守卫清理
 
@@ -110,10 +110,11 @@ Antigravity ZH/
 
 ## 📦 版本记录
 
-当前版本 **v1.0.1**（汉化内核 **v93**）适配 Google Antigravity **2.40.0**（Windows x64），为 **最新版本、默认版本**：
+当前版本 **v1.0.2**（汉化内核 **v94**）适配 Google Antigravity **2.40.0**（Windows x64），为 **最新版本、默认版本**：
 
 - 界面词条 **9,805 条**，技能与概览正文 **1,138 篇**；单文件自包含 EXE（`asInvoker` 免 UAC）。
+- **v1.0.2 修复**：Antigravity 2.40.0 将本地服务从 `https://127.0.0.1` 改为 `http://127.0.0.1`，导致旧版注入失效/不自动汉化；现已同时兼容 http/https 回环，免改包与永久安装均恢复。
 - 默认 **免改包 CDP 自动附着**（零文件修改、不碰 `app.asar`），并保留 **ASAR 永久安装** 作为备用模式。
-- 下载与校验见 **[Releases](https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/latest)**（`Antigravity-ZH-1.0.1-Windows-x64.zip`、`SHA256SUMS.txt`）。
+- 下载与校验见 **[Releases](https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/latest)**（`Antigravity-ZH-1.0.2-Windows-x64.zip`、`SHA256SUMS.txt`）。
 
 > 历史版本不再在 README 罗列，如需考古请查看 [Releases](https://github.com/iMankoppai/Antigravity-ZH-Patch/releases) 与 `docs/`。

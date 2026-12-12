@@ -1,10 +1,10 @@
 # 交接文档（HANDOFF）
 
-> 最新本机构建：管理器 v1.0.1 / 内核 v93，支持 Antigravity 2.40.0。已内置免改包 CDP 自动附着守护（`CdpAutoAttachService`）、渲染层原生右键菜单加固、一键带 CDP 启动、浅色冰蓝极简 UI 与 `asInvoker` 免 UAC 运行，同时完整保留 ASAR 永久安装作为备用模式。本机当前保留 2.39.0 官方原版 `app.asar` 并以纯免改包模式运行。
+> 最新本机构建：管理器 v1.0.2 / 内核 v94，支持 Antigravity 2.40.0。已内置免改包 CDP 自动附着守护（`CdpAutoAttachService`）、渲染层原生右键菜单加固、一键带 CDP 启动、浅色冰蓝极简 UI 与 `asInvoker` 免 UAC 运行，同时完整保留 ASAR 永久安装作为备用模式。本机当前保留 2.39.0 官方原版 `app.asar` 并以纯免改包模式运行。
 
 写给接手本项目维护工作的人。目标：**不依赖任何口头交接，读完这份 + 按清单跑一遍，就能独立完成"官方更新后重新适配"的全流程**。
 
-- 编写日期：2026-10-31（持续随版本更新；最近整理：2026-12-12）。当前交接状态：管理器 v1.0.1（`asInvoker` 浅色极简版）/ 汉化内核 v93 / 适配 Antigravity 2.40.0 / 词库 9,805 条 / 技能与概览正文 1,138 篇 / 本机纯免改包模式。
+- 编写日期：2026-10-31（持续随版本更新；最近整理：2026-12-12）。当前交接状态：管理器 v1.0.2（`asInvoker` 浅色极简版）/ 汉化内核 v94 / 适配 Antigravity 2.40.0 / 词库 9,805 条 / 技能与概览正文 1,138 篇 / 本机纯免改包模式。
 - 当前基线（版本、哈希、最近验证）**只看一处**：根目录 [`当前状态.json`](当前状态.json)。本文件的数字是交接时点快照。
 - 规范性流程（怎样才算做对、发布判定标准）在 [`docs/项目维护与交付指导书.md`](docs/项目维护与交付指导书.md)；本文件是实操手册，两者冲突时以指导书 + 实际门禁为准。
 
@@ -144,20 +144,21 @@ npm ci
 - **技能与概览正文边界**：弹窗（`[data-testid="doc-row-modal"]`）与插件详情页概览（`section[aria-label="Readme"]`）正文均按 Markdown 指纹匹配；官方改正文会导致失配、回退英文。内核已采用「轻量索引 + 主进程 Brotli 压缩正文池 + Promise-Bridge 按需懒加载」，989 条 `additionalDocuments`（928 篇插件技能 + 56 篇插件概览 `README.md` + 5 篇内置附加）+ 149 条内置/核心正文压缩后 `zh-bundle.js` 约 6.6 MB、页面首次注入仅 ~2.6 MB，正文仅在点开弹窗或概览页时按篇下发。译文原文分别存于 `localization/partner-skill-docs/` 与 `localization/plugin-readmes/`。
 - **天青蓝气泡纯配色补丁依赖用户消息选择器**：自 2.32.1 起补丁不再改动布局尺寸，仅针对 `body:not(.theme-dark)` / `body.theme-dark` 下的 `.agy-user-bubble-frame:has(> [data-testid="user-message-bubble"])`、`[data-testid="user-message-bubble"]` 与 `[data-testid="user-message-content"]` 覆写颜色；若官方后续调整对应属性或类名，需同步更新 `theme-azure-bubble.css`，`tests/renderer/azure-theme-regression.cjs`（12 项）负责守护配色与零尺寸变化。
 
-## 10. 当前状态（内核 v93 / Antigravity 2.40.0）
+## 10. 当前状态（内核 v94 / Antigravity 2.40.0）
 
-**2026-12-12（内核 v93，本地适配）：适配 Antigravity 2.40.0（9,805 词条）。**
+**2026-12-12（内核 v94 / 管理器 v1.0.2）：适配 Antigravity 2.40.0 并修复 http 注入回归（9,805 词条）。**
+- **关键修复（v94）**：2.40.0 把 Hub 本地服务从 `https://127.0.0.1` 改成了 `http://127.0.0.1`。原 `CdpHotPatcher.PageTargetsAsync` 只挑选 https 页面（把真实主窗口过滤掉 → 免改包“不自动汉化”），内核生成器的 `attach()` 白名单也只放行 `https://127.0.0.1`（→ 永久安装也不注入）。两处均已改为接受 **127.0.0.1 的 http 与 https**（远程 http/https 仍拒绝），`wrapper-guard` 回归同步更新。这是 v1.0.1 出问题的根因，v1.0.2 修复。
 - **版本与差分**：官方自动更新把 `app.asar` 整体替换为 2.40.0（7,635,095 字节 / `2b9919d7…`）并删除 `app.asar.bak`（常态）。未能取得 2.39.0 原版做逐模块差分；渲染端 `main.js` 14,302,368→14,326,953 字节（`e7d4992f…`→`a6b3efbc…`），新增字面量 810 / 移除 1,624，界面候选 122 条。
 - **锚点**：18 个注入锚点中 17 个恰好命中，**仅 `dist/ideInstall/wizard.js` 首次运行向导失配**（官方把 `wizardWindow.loadURL(...)` 拆成多行并加入 eslint 注释）；已在 `AsarCleanPatcher.cs`（新旧双锚点兜底）与 `scripts/lib/client-anchors.cjs` 同步多行锚点，复验 18/18。
-- **内核与词库**：v93 / **9,805 条**词库（`localization/v93-ui-additions.json` 净新增 75 条），`translate.js` 新增 23 条动态模板，`patchVersion` 92→93；覆盖内置浏览器标签页/共享控制、Swarm 看板、项目邀请、附加问题、思考强度与模型选择、排队消息重排、插件/自定义项同步、组织策略/远程智能体限制、语音听写与音频转写提示等；`zh-bundle.js` SHA `3d469645…`（7,070,362 字节）。
-- **基线与门禁**：登记 2.40.0 官方原版基线（`2b9919d7…`，7,635,095 字节，18 锚点全命中）；引擎安装演习 7,635,095→14,708,295 字节回读通过；`scripts/check-current.ps1 -AsarPath '' -PristineAsarPath work/2-40-0-probe/app.asar` **44/44 全绿（0 失败 0 跳过）**，41 项兼容修复 + 17 项自动附着 + 进程守卫 + 自更新全过。
-- **启用提示**：已用当前源码编译的最终 v93 EXE（`62901FE0…`，74,337,587 字节）替换根目录管理器 EXE（旧 v92 构建备份于 `work/backup/AntigravityZhManager-v92-DA44ABA2.exe`）。当前为免改包 CDP 模式，待下次带 CDP 启动客户端后由管理器自动注入 v93（9,805 条）；深层界面文案按 `docs/现场验收清单.md` 实机抽验。
+- **内核与词库**：v94 / **9,805 条**词库（`localization/v93-ui-additions.json` 净新增 75 条），`translate.js` 新增 23 条动态模板，`patchVersion` 93→94；覆盖内置浏览器标签页/共享控制、Swarm 看板、项目邀请、附加问题、思考强度与模型选择、排队消息重排、插件/自定义项同步、组织策略/远程智能体限制、语音听写与音频转写提示等；`zh-bundle.js` SHA `9c4f27f0…`（7,070,399 字节）。
+- **基线与门禁**：登记 2.40.0 官方原版基线（`2b9919d7…`，7,635,095 字节，18 锚点全命中）；引擎安装演习 7,635,095→14,708,332 字节回读通过；`scripts/check-current.ps1 -AsarPath '' -PristineAsarPath work/2-40-0-probe/app.asar` **44/44 全绿（0 失败 0 跳过）**，41 项兼容修复 + 17 项自动附着 + 进程守卫 + 自更新全过。
+- **启用提示**：已用当前源码编译的最终 v94 EXE（`113FE734…`，74,337,636 字节）替换根目录管理器 EXE（旧 v92 构建备份于 `work/backup/AntigravityZhManager-v92-DA44ABA2.exe`）。当前为免改包 CDP 模式：彻底退出客户端后点「Antigravitly」临时会话快捷方式，或常开管理器自动附着 + 用带调试端口的「Antigravity」快捷方式启动，即自动注入 v94（9,805 条）；深层界面文案按 `docs/现场验收清单.md` 实机抽验。
 
 > 上一版（内核 v92 / Antigravity 2.39.0 / 9,730 词条）历史记录见 Git 历史与 Releases；当前基线一律以 [`当前状态.json`](当前状态.json) 为准。
 
 
 **当前交接注意事项**
 1. `scripts/check-current.ps1` 含中文且无 BOM，**必须用 `pwsh` 7**；本机未永久安装 `app.asar` 时，跑源码门禁传 `-AsarPath ''` 或传入隔离归档路径；构建管理器需要 .NET 10 SDK（`global.json` 锁 10.0.100，rollForward latestFeature，本机路径 `C:\Users\24844\.dotnet\dotnet.exe`）。
-2. 自 2.34.0 起 Hub 为 `WebContentsView`，永久安装内嵌的 `zh-bundle.attach()` 已通过 `utils.getHubWebContents(win)` 解析真实页面；免改包 CDP 直接连接 `DevToolsActivePort` 里的 `https://127.0.0.1` page 目标。
-3. v1.0.1 已发布 GitHub Release（https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/tag/v1.0.1 ）；具体哈希与状态一律以 [`当前状态.json`](当前状态.json) 为准。
-4. 本项目只保留当前版本 v1.0.1；历史逐版适配与发布记录不再随仓库提供。
+2. 自 2.34.0 起 Hub 为 `WebContentsView`，永久安装内嵌的 `zh-bundle.attach()` 已通过 `utils.getHubWebContents(win)` 解析真实页面；免改包 CDP 直接连接 `DevToolsActivePort` 里的 page 目标——**注意 2.40.0 起该页面是 `http://127.0.0.1`（此前为 https），注入器已同时兼容 http/https 回环**。
+3. v1.0.2 已发布 GitHub Release（https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/tag/v1.0.2 ）；具体哈希与状态一律以 [`当前状态.json`](当前状态.json) 为准。
+4. 本项目只保留当前版本 v1.0.2；历史逐版适配与发布记录不再随仓库提供。

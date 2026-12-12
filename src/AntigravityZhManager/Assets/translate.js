@@ -1,5 +1,5 @@
 (() => {
-  const patchVersion = 93;
+  const patchVersion = 94;
   const skillDetails = window.__antigravityZhSkillDetails || { documents: [], translations: {} };
   const detailDocuments = [...skillDetails.documents, ...(skillDetails.additionalDocuments || []), ...(skillDetails.builtinDocuments || [])];
   const detailDocsByHid = new Map();

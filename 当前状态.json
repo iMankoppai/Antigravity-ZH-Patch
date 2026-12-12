@@ -1,6 +1,6 @@
 {
   "project": "Antigravity-ZH",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "adaptedAppVersion": "2.40.0",
   "termsCount": 9805,
   "architecture": "C# .NET 10 WPF Single-File Self-Contained EXE",
@@ -15,15 +15,15 @@
   "isolatedAsarSha256": null,
   "isolatedAsarNote": "2.40.0 隔离适配产物（引擎安装演习：官方原版 7,635,095 字节 → 补丁版 14,708,295 字节，回读校验通过）；内核 v93 / 9,805 词条 / 80 静态词条 + 23 动态模板。",
   "installedKernelSha256": null,
-  "managerExeSha256": "4654028246EFEA74B5FE8C194B53275026F7F6E7E2E2AEC10B366AE68C00DAE4",
-  "managerExeNote": "v1.0.1 发布构建（内嵌最终内核 v93 / 9,805 词条）：适配 Antigravity 2.40.0，含内置浏览器标签页/共享控制、Swarm 看板、项目邀请、附加问题、思考强度与模型选择、排队消息重排、插件/自定义项同步、组织策略与远程智能体限制、语音听写与音频转写提示等补译。根目录 EXE 与 dist 发布包均为 v1.0.1。",
-  "releaseZip": "dist/Antigravity-ZH-1.0.1-Windows-x64.zip",
-  "releaseZipSha256": "DEC4556B2422F4F60CD3B22D1841F90C11E770FE5D4E9B1B412FFEF59C24BA13",
-  "publishedInfo": "v1.0.1 已发布 GitHub Release（https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/tag/v1.0.1），资产：Antigravity-ZH-1.0.1-Windows-x64.zip、AntigravityZhManager.exe、SHA256SUMS.txt、release-metadata.json。根目录 EXE 与 dist 发布包均已更新为 v1.0.1。",
-  "updatedAt": "2026-12-12T05:55:05.864Z",
-  "patchVersion": 93,
+  "managerExeSha256": "113FE73419648193270987C0811555465022AD942A454FF0D53E2D782C9CE53E",
+  "managerExeNote": "v1.0.2 修复版（内核 v94 / 9,805 词条）：修复 Antigravity 2.40.0 将 Hub 本地服务从 https 改为 http 后，免改包 CDP 注入器与 attach 包装器只认 https 导致“不自动汉化”的回归。适配 2.40.0 的全部文案补译保留。根目录 EXE 与 dist 发布包均为 v1.0.2。",
+  "releaseZip": "dist/Antigravity-ZH-1.0.2-Windows-x64.zip",
+  "releaseZipSha256": "8C19F0F7D40A6CC379C484CF81E57FD6461A731CF68DD5CDBCA1A61B7A92B71C",
+  "publishedInfo": "v1.0.2 已发布 GitHub Release（https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/tag/v1.0.2），资产：Antigravity-ZH-1.0.2-Windows-x64.zip、AntigravityZhManager.exe、SHA256SUMS.txt、release-metadata.json。根目录 EXE 与 dist 发布包均为 v1.0.2。v1.0.1 因 http 注入回归已被 v1.0.2 取代。",
+  "updatedAt": "2026-12-12T06:23:52.293Z",
+  "patchVersion": 94,
   "installedPatchVersion": null,
-  "releaseUrl": "https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/tag/v1.0.1",
+  "releaseUrl": "https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/tag/v1.0.2",
   "trayIcon": {
     "palette": "violet-purple",
     "bitDepth": 32,
@@ -83,11 +83,11 @@
     "note": "默认采用零改包 CDP 自动附着（含窗口内原生右键菜单首项分隔线/子菜单递归与项目名防误翻、天青蓝气泡同步、大 DOM 页面 10 秒等待、手动恢复英文暂停保护、一键带 --remote-debugging-port=0 启动）；托盘采用原生 Win32 Shell_NotifyIconW 并在「检查更新」前提供持久化「最小化到托盘」滑动开关；ASAR 永久安装作为备用模式完整保留。"
   },
   "localOnly": true,
-  "sourceKernelSha256": "3d469645f66ce8787a185b2c590bbffc773b650df82f91672586687e578b14f0",
+  "sourceKernelSha256": "9c4f27f017b5d46dffa1db9ebfbf74b9389fa99c10ea0ed8587f05ca68e8f3ce",
   "permanentInstallPending": false,
   "installedDiskPatchVersion": null,
   "pendingRelease": false,
-  "nextAction": "v1.0.1 已发布。管理器内嵌内核 v93（9,805 词条）适配 Antigravity 2.40.0；用户端「检查更新」可获取新 EXE。免改包 CDP 模式下带 CDP 启动客户端即自动注入 v93；深层界面文案按 docs/现场验收清单.md 实机抽验。",
+  "nextAction": "v1.0.2 已发布（内核 v94）。修复了 2.40.0 上“注入不生效/不自动汉化”。用法：彻底退出 Antigravity 后，用「Antigravitly」临时会话快捷方式启动；或常开管理器自动附着 + 用带调试端口的「Antigravity」快捷方式启动。深层界面按 docs/现场验收清单.md 抽验。",
   "skillBody": {
     "implemented": true,
     "source": "skill-details.json additionalDocuments (partner skill body renderedHtml)",
@@ -102,23 +102,36 @@
   },
   "historyArchives": [],
   "activeMode": "cdp-auto-attach",
-  "managerExeBytes": 74337605,
+  "managerExeBytes": 74337636,
   "managerCandidateExe": {
     "path": "AntigravityZhManager.exe",
-    "sha256": "4654028246EFEA74B5FE8C194B53275026F7F6E7E2E2AEC10B366AE68C00DAE4",
-    "bytes": 74337605,
+    "sha256": "113FE73419648193270987C0811555465022AD942A454FF0D53E2D782C9CE53E",
+    "bytes": 74337636,
     "promoted": true,
-    "buildDir": "work/2-40-0-probe/publish-101",
+    "buildDir": "work/2-40-0-probe/publish-102",
     "backups": [
       "work/backup/AntigravityZhManager-v92-DA44ABA2.exe"
     ],
-    "note": "最终发布构建：内核 v93 / 9,805 词条，适配 2.40.0；已替换根 EXE 并随 v1.0.1 Release 发布。"
+    "note": "最终发布构建：内核 v94 / 9,805 词条，适配 2.40.0 且修复 http 注入回归；已替换根 EXE 并随 v1.0.2 Release 发布。"
   },
-  "v93Verification": {
+  "adaptation240": {
+    "rendererSha256": "a6b3efbc4b393dcf85219a31d66e27cedc233cfc83312e1e9765db76b4fb37e8",
+    "diff": "work/2-40-0-probe/renderer-diff.json",
+    "stringDelta": "+810 / −1,624（122 条界面候选 → 75 条新词条 + 23 条动态模板）",
+    "liveAcceptance": [
+      "内核 v93 / 9,805 词条已构建，bundle sha 3d469645…",
+      "引擎安装演习：2.40.0 原版 7,635,095 → 补丁版 14,708,295，回读逐字节校验通过",
+      "全量门禁 44/44 全绿（0 失败 0 跳过），含 41 项兼容修复 + 17 项自动附着 + 进程守卫 + 自更新",
+      "v1.0.2：修复 http 注入回归，全量门禁 44/44；引擎安装演习 7,635,095→14,708,332 回读通过"
+    ],
+    "anchorChange": "dist/ideInstall/wizard.js 首次运行向导 loadURL 多行化（新增 eslint 注释），已在补丁器与锚点清单增加多行兜底",
+    "protocolFix": "2.40.0 Hub 改用 http://127.0.0.1；已修复注入器与 attach 包装器的 https-only 过滤（v94 / v1.0.2）。"
+  },
+  "v94Verification": {
     "performed": true,
-    "checkedAt": "2026-12-12T05:49:18.991Z",
+    "checkedAt": "2026-12-12T06:23:52.293Z",
     "clientVersion": "2.40.0",
-    "patchVersion": 93,
+    "patchVersion": 94,
     "termsCount": 9805,
     "newDictionaryEntries": 75,
     "newDynamicRules": 23,
@@ -127,9 +140,9 @@
     "pristineBytes": 7635095,
     "rendererSha256": "a6b3efbc4b393dcf85219a31d66e27cedc233cfc83312e1e9765db76b4fb37e8",
     "rendererBytes": 14326953,
-    "bundleSha256": "3d469645f66ce8787a185b2c590bbffc773b650df82f91672586687e578b14f0",
-    "bundleBytes": 7070362,
-    "isolatedBytes": 14708295,
+    "bundleSha256": "9c4f27f017b5d46dffa1db9ebfbf74b9389fa99c10ea0ed8587f05ca68e8f3ce",
+    "bundleBytes": 7070399,
+    "isolatedBytes": 14708332,
     "requiredChecks": 44,
     "failed": 0,
     "skipped": 0,
@@ -141,17 +154,7 @@
     },
     "liveProbe": "本机免改包 CDP 模式：引擎安装演习已证明 2.40.0 原版可被完整打补丁（7,635,095→14,708,295 回读通过）；运行中客户端为 WebContentsView，无 CDP page target，agent 环境无法直接读取 DOM，实机界面需用户启动带 CDP 客户端后由管理器自动注入 v93 并按现场验收清单抽验。",
     "wizardAnchorFix": true,
-    "released": true
-  },
-  "adaptation240": {
-    "rendererSha256": "a6b3efbc4b393dcf85219a31d66e27cedc233cfc83312e1e9765db76b4fb37e8",
-    "diff": "work/2-40-0-probe/renderer-diff.json",
-    "stringDelta": "+810 / −1,624（122 条界面候选 → 75 条新词条 + 23 条动态模板）",
-    "liveAcceptance": [
-      "内核 v93 / 9,805 词条已构建，bundle sha 3d469645…",
-      "引擎安装演习：2.40.0 原版 7,635,095 → 补丁版 14,708,295，回读逐字节校验通过",
-      "全量门禁 44/44 全绿（0 失败 0 跳过），含 41 项兼容修复 + 17 项自动附着 + 进程守卫 + 自更新"
-    ],
-    "anchorChange": "dist/ideInstall/wizard.js 首次运行向导 loadURL 多行化（新增 eslint 注释），已在补丁器与锚点清单增加多行兜底"
+    "released": true,
+    "protocolFix": "2.40.0 把 Hub 本地服务从 https://127.0.0.1 改为 http://127.0.0.1；CdpHotPatcher.PageTargetsAsync 与内核生成器 attach() 白名单均已改为接受 127.0.0.1 的 http 与 https（远程 http/https 仍拒绝）。wrapper-guard 回归同步更新。"
   }
 }

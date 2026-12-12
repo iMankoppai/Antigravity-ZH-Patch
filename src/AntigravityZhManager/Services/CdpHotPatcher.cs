@@ -55,9 +55,11 @@ public static class CdpHotPatcher
         var result = new List<PageTarget>();
         foreach (var page in document.RootElement.EnumerateArray())
         {
+            // 2.40.0 起 Hub 本地服务改为 http://127.0.0.1（此前为 https）。本地回环的
+            // http/https 都需要接受，否则会把真实主窗口过滤掉导致免改包注入失效。
             if (page.GetProperty("type").GetString() != "page" ||
                 !Uri.TryCreate(page.GetProperty("url").GetString(), UriKind.Absolute, out var origin) ||
-                origin.Scheme != "https" || origin.Host != "127.0.0.1") continue;
+                (origin.Scheme != "https" && origin.Scheme != "http") || origin.Host != "127.0.0.1") continue;
             if (page.TryGetProperty("webSocketDebuggerUrl", out var endpoint) &&
                 Uri.TryCreate(endpoint.GetString(), UriKind.Absolute, out var uri) &&
                 uri.Scheme == "ws" && uri.Host == "127.0.0.1" && uri.Port == port)

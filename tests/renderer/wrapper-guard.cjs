@@ -1,5 +1,6 @@
 'use strict';
-// 验证包装器的 attach() 协议白名单：https://127.0.0.1 与 data: 放行，其他拒绝。
+// 验证包装器的 attach() 协议白名单：127.0.0.1 的 http/https 与 data: 放行，其他（含远程 http/https）拒绝。
+// 注：2.40.0 起 Hub 本地服务从 https://127.0.0.1 改为 http://127.0.0.1，故本地 http 必须放行。
 const fs = require('fs');
 const vm = require('vm');
 const bundle = fs.readFileSync('src/AntigravityZhManager/Assets/zh-bundle.js', 'utf8');
@@ -26,9 +27,10 @@ function run(attachUrl, currentUrl) {
 
 const cases = [
   ['https://127.0.0.1:53744/', 'https://127.0.0.1:53744/', true, 'local https allowed'],
+  ['http://127.0.0.1:53744/', 'http://127.0.0.1:53744/', true, 'local http allowed (2.40.0)'],
   ['data:text/html;charset=utf-8,%3C!DOCTYPE%20html%3E', 'data:text/html;charset=utf-8,%3C!DOCTYPE%20html%3E', true, 'data url allowed (wizard)'],
   ['https://evil.example.com/', 'https://evil.example.com/', false, 'remote https rejected'],
-  ['http://127.0.0.1:1234/', 'http://127.0.0.1:1234/', false, 'plain http rejected'],
+  ['http://evil.example.com/', 'http://evil.example.com/', false, 'remote http rejected'],
   ['file:///C:/x.html', 'file:///C:/x.html', false, 'file url rejected'],
   ['data:text/html,<b>x</b>', 'https://127.0.0.1:53744/other', false, 'data attached but wrong origin rejected'],
 ];
