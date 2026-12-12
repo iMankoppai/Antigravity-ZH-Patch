@@ -20,7 +20,7 @@
   "releaseZip": "dist/Antigravity-ZH-1.0.2-Windows-x64.zip",
   "releaseZipSha256": "8C19F0F7D40A6CC379C484CF81E57FD6461A731CF68DD5CDBCA1A61B7A92B71C",
   "publishedInfo": "v1.0.2 已发布 GitHub Release（https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/tag/v1.0.2），资产：Antigravity-ZH-1.0.2-Windows-x64.zip、AntigravityZhManager.exe、SHA256SUMS.txt、release-metadata.json。根目录 EXE 与 dist 发布包均为 v1.0.2。v1.0.1 因 http 注入回归已被 v1.0.2 取代。",
-  "updatedAt": "2026-12-12T06:23:52.293Z",
+  "updatedAt": "2026-12-12T12:19:51.586Z",
   "patchVersion": 94,
   "installedPatchVersion": null,
   "releaseUrl": "https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/tag/v1.0.2",
@@ -155,6 +155,9 @@
     "liveProbe": "本机免改包 CDP 模式：引擎安装演习已证明 2.40.0 原版可被完整打补丁（7,635,095→14,708,295 回读通过）；运行中客户端为 WebContentsView，无 CDP page target，agent 环境无法直接读取 DOM，实机界面需用户启动带 CDP 客户端后由管理器自动注入 v93 并按现场验收清单抽验。",
     "wizardAnchorFix": true,
     "released": true,
-    "protocolFix": "2.40.0 把 Hub 本地服务从 https://127.0.0.1 改为 http://127.0.0.1；CdpHotPatcher.PageTargetsAsync 与内核生成器 attach() 白名单均已改为接受 127.0.0.1 的 http 与 https（远程 http/https 仍拒绝）。wrapper-guard 回归同步更新。"
+    "protocolFix": "2.40.0 把 Hub 本地服务从 https://127.0.0.1 改为 http://127.0.0.1；CdpHotPatcher.PageTargetsAsync 与内核生成器 attach() 白名单均已改为接受 127.0.0.1 的 http 与 https（远程 http/https 仍拒绝）。wrapper-guard 回归同步更新。",
+    "liveVerified": true,
+    "liveVerifiedAt": "2026-12-12T12:19:51.585Z",
+    "liveVerifiedNote": "用户于本机实测确认 v1.0.2 在 Antigravity 2.40.0 上注入生效、界面中文化。"
   }
 }
