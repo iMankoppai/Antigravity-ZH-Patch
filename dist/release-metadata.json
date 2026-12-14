@@ -1,13 +1,13 @@
 {
   "productName": "Antigravity 汉化管理器",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "platform": "win-x64",
-  "zip": "Antigravity-ZH-1.0.2-Windows-x64.zip",
-  "zipSha256": "8c19f0f7d40a6cc379c484cf81e57fd6461a731cf68dd5cdbca1a61b7a92b71c",
-  "zipBytes": 68395819,
+  "zip": "Antigravity-ZH-1.0.3-Windows-x64.zip",
+  "zipSha256": "f7e4e49357ed2d802329c600320e649aacab8727796c49875602932850834fd3",
+  "zipBytes": 68396340,
   "exe": "AntigravityZhManager.exe",
   "exeAsset": "AntigravityZhManager.exe",
-  "exeSha256": "113fe73419648193270987c0811555465022ad942a454ff0d53e2d782c9ce53e",
+  "exeSha256": "57d72b61527067fc118b6275854922e8bbfba56df14c78b343ae03b0603c93d1",
   "releaseMetadataVersion": 1,
-  "generatedAt": "2026-12-12T06:23:30.465Z"
+  "generatedAt": "2026-12-14T23:39:46.001Z"
 }

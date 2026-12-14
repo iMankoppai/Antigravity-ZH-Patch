@@ -1,7 +1,7 @@
 {
   "project": "Antigravity-ZH",
-  "version": "1.0.2",
-  "adaptedAppVersion": "2.40.0",
+  "version": "1.0.3",
+  "adaptedAppVersion": "2.40.1",
   "termsCount": 9805,
   "architecture": "C# .NET 10 WPF Single-File Self-Contained EXE",
   "cleanMode": true,
@@ -10,20 +10,20 @@
   "sourcePath": "src/AntigravityZhManager",
   "installDir": "C:/Users/24844/AppData/Local/Programs/antigravity",
   "officialBackup": "C:\\Users\\24844\\AppData\\Local\\Programs\\antigravity\\resources\\app.asar.bak",
-  "officialAsarSha256": "2b9919d7afadf9209fecbdff9ec967cd601a68fc562a14521ad866a99270e396",
-  "installedAsarSha256": "2b9919d7afadf9209fecbdff9ec967cd601a68fc562a14521ad866a99270e396",
-  "isolatedAsarSha256": null,
-  "isolatedAsarNote": "2.40.0 隔离适配产物（引擎安装演习：官方原版 7,635,095 字节 → 补丁版 14,708,295 字节，回读校验通过）；内核 v93 / 9,805 词条 / 80 静态词条 + 23 动态模板。",
+  "officialAsarSha256": "83737eca125ff38853069fff098713b1079af46e6163fe8a8892bd3b6065bbbf",
+  "installedAsarSha256": "83737eca125ff38853069fff098713b1079af46e6163fe8a8892bd3b6065bbbf",
+  "isolatedAsarSha256": "bd8bb2ff7e15e021fcdcf97572a137b7ccc174aca45c448fa35f735359b91787",
+  "isolatedAsarNote": "2.40.1 隔离适配产物（引擎安装演习：官方原版 7,635,095 字节 → 补丁版 14,708,332 字节，回读校验通过）；沿用内核 v94 / 9,805 词条。",
   "installedKernelSha256": null,
-  "managerExeSha256": "113FE73419648193270987C0811555465022AD942A454FF0D53E2D782C9CE53E",
-  "managerExeNote": "v1.0.2 修复版（内核 v94 / 9,805 词条）：修复 Antigravity 2.40.0 将 Hub 本地服务从 https 改为 http 后，免改包 CDP 注入器与 attach 包装器只认 https 导致“不自动汉化”的回归。适配 2.40.0 的全部文案补译保留。根目录 EXE 与 dist 发布包均为 v1.0.2。",
-  "releaseZip": "dist/Antigravity-ZH-1.0.2-Windows-x64.zip",
-  "releaseZipSha256": "8C19F0F7D40A6CC379C484CF81E57FD6461A731CF68DD5CDBCA1A61B7A92B71C",
-  "publishedInfo": "v1.0.2 已发布 GitHub Release（https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/tag/v1.0.2），资产：Antigravity-ZH-1.0.2-Windows-x64.zip、AntigravityZhManager.exe、SHA256SUMS.txt、release-metadata.json。根目录 EXE 与 dist 发布包均为 v1.0.2。v1.0.1 因 http 注入回归已被 v1.0.2 取代。",
-  "updatedAt": "2026-12-12T12:19:51.586Z",
+  "managerExeSha256": "57D72B61527067FC118B6275854922E8BBFBA56DF14C78B343AE03B0603C93D1",
+  "managerExeNote": "v1.0.3 发布构建（内核 v94 / 9,805 词条）：适配 Antigravity 2.40.1（2.40.0→2.40.1 仅 package.json 版本号变化），内嵌 2.40.1 官方基线；根目录 EXE 与 dist 发布包均为 v1.0.3。",
+  "releaseZip": "dist/Antigravity-ZH-1.0.3-Windows-x64.zip",
+  "releaseZipSha256": "F7E4E49357ED2D802329C600320E649AACAB8727796C49875602932850834FD3",
+  "publishedInfo": "v1.0.3 已发布 GitHub Release（https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/tag/v1.0.3），资产：Antigravity-ZH-1.0.3-Windows-x64.zip、AntigravityZhManager.exe、SHA256SUMS.txt、release-metadata.json。根目录 EXE 与 dist 发布包均为 v1.0.3。",
+  "updatedAt": "2026-12-14T23:40:13.362Z",
   "patchVersion": 94,
   "installedPatchVersion": null,
-  "releaseUrl": "https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/tag/v1.0.2",
+  "releaseUrl": "https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/tag/v1.0.3",
   "trayIcon": {
     "palette": "violet-purple",
     "bitDepth": 32,
@@ -87,7 +87,7 @@
   "permanentInstallPending": false,
   "installedDiskPatchVersion": null,
   "pendingRelease": false,
-  "nextAction": "v1.0.2 已发布（内核 v94）。修复了 2.40.0 上“注入不生效/不自动汉化”。用法：彻底退出 Antigravity 后，用「Antigravitly」临时会话快捷方式启动；或常开管理器自动附着 + 用带调试端口的「Antigravity」快捷方式启动。深层界面按 docs/现场验收清单.md 抽验。",
+  "nextAction": "v1.0.3 已发布（内核 v94 / 适配 Antigravity 2.40.1）。官方 2.40.1 是版本号小版本；免改包 CDP 自动附着或永久安装均可直接使用，深层界面按 docs/现场验收清单.md 抽验。",
   "skillBody": {
     "implemented": true,
     "source": "skill-details.json additionalDocuments (partner skill body renderedHtml)",
@@ -102,17 +102,18 @@
   },
   "historyArchives": [],
   "activeMode": "cdp-auto-attach",
-  "managerExeBytes": 74337636,
+  "managerExeBytes": 74337868,
   "managerCandidateExe": {
     "path": "AntigravityZhManager.exe",
-    "sha256": "113FE73419648193270987C0811555465022AD942A454FF0D53E2D782C9CE53E",
-    "bytes": 74337636,
+    "sha256": "57D72B61527067FC118B6275854922E8BBFBA56DF14C78B343AE03B0603C93D1",
+    "bytes": 74337868,
     "promoted": true,
-    "buildDir": "work/2-40-0-probe/publish-102",
+    "buildDir": "work/2-40-1-probe/publish-103",
     "backups": [
-      "work/backup/AntigravityZhManager-v92-DA44ABA2.exe"
+      "work/backup/AntigravityZhManager-v92-DA44ABA2.exe",
+      "work/backup/AntigravityZhManager-v102-113FE734.exe"
     ],
-    "note": "最终发布构建：内核 v94 / 9,805 词条，适配 2.40.0 且修复 http 注入回归；已替换根 EXE 并随 v1.0.2 Release 发布。"
+    "note": "最终 v1.0.3 发布构建：内核 v94 / 9,805 词条，适配 Antigravity 2.40.1；已替换根 EXE 并随 v1.0.3 Release 发布。"
   },
   "adaptation240": {
     "rendererSha256": "a6b3efbc4b393dcf85219a31d66e27cedc233cfc83312e1e9765db76b4fb37e8",
@@ -159,5 +160,27 @@
     "liveVerified": true,
     "liveVerifiedAt": "2026-12-12T12:19:51.585Z",
     "liveVerifiedNote": "用户于本机实测确认 v1.0.2 在 Antigravity 2.40.0 上注入生效、界面中文化。"
+  },
+  "adaptation241": {
+    "kind": "version-bump-only",
+    "clientVersion": "2.40.1",
+    "pristineAsarSha256": "83737eca125ff38853069fff098713b1079af46e6163fe8a8892bd3b6065bbbf",
+    "pristineBytes": 7635095,
+    "diff": "work/2-40-1-probe/client-update-diff.json",
+    "rendererSha256": "a6b3efbc4b393dcf85219a31d66e27cedc233cfc83312e1e9765db76b4fb37e8",
+    "rendererBytes": 14326953,
+    "stringDelta": "0（仅 package.json version 2.40.0→2.40.1；其余 1,196 个条目逐项一致；渲染端 main.js 未变）",
+    "anchorsAllPass": true,
+    "isolatedAsarSha256": "bd8bb2ff7e15e021fcdcf97572a137b7ccc174aca45c448fa35f735359b91787",
+    "isolatedBytes": 14708332,
+    "requiredChecks": 44,
+    "failed": 0,
+    "skipped": 0,
+    "liveVerified": true,
+    "liveVerifiedNote": "运行中 2.40.1 客户端 CDP 热注入 v94 成功：patchVersion=94、lang=zh-CN、9,805 条。",
+    "note": "2.40.0→2.40.1 仅 package.json 的 version 变化（7,635,095 字节不变）；18 个注入锚点全部恰好命中；无需改内核与词库（沿用 v94 / 9,805 词条），zh-bundle.js 未变。",
+    "gateReport": "work/2-40-1-probe/check-current-241.json",
+    "liveVerifiedAt": "2026-12-14T23:34:33.133Z",
+    "released": true
   }
 }
