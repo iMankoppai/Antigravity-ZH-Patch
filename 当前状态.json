@@ -19,11 +19,11 @@
   "managerExeNote": "v1.0.4 本地构建（内核 v95 / 9,970 词条）：适配 Antigravity 2.41.1（chrome.i18n 消息目录迁移），内嵌 2.41.1 官方基线；根目录 EXE 与 dist 发布包一致。",
   "releaseZip": "dist/Antigravity-ZH-1.0.4-Windows-x64.zip",
   "releaseZipSha256": "17f29d8a7272a39e02a30628738073e044b3e34dacba7bbb5a10000c4b6462dc",
-  "publishedInfo": "v1.0.4 已本地构建并打包（dist/Antigravity-ZH-1.0.4-Windows-x64.zip），尚未发布 GitHub Release。",
-  "updatedAt": "2026-12-15T11:25:31.314Z",
+  "publishedInfo": "v1.0.4 已发布 GitHub Release（https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/tag/v1.0.4），资产：Antigravity-ZH-1.0.4-Windows-x64.zip、AntigravityZhManager.exe、SHA256SUMS.txt、release-metadata.json。",
+  "updatedAt": "2026-12-15T11:38:07.422Z",
   "patchVersion": 95,
   "installedPatchVersion": null,
-  "releaseUrl": "https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/tag/v1.0.3",
+  "releaseUrl": "https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/tag/v1.0.4",
   "trayIcon": {
     "palette": "violet-purple",
     "bitDepth": 32,
@@ -86,8 +86,8 @@
   "sourceKernelSha256": "7d25dd69f66139270c64b7eb777b5db6e1c31df5670059d697efea884a29bd0d",
   "permanentInstallPending": false,
   "installedDiskPatchVersion": null,
-  "pendingRelease": true,
-  "nextAction": "v1.0.4（内核 v95 / 适配 Antigravity 2.41.1）已完成全量门禁 45/45 与实机 CDP 热注入验证；待按 docs/现场验收清单.md 做人工深层抽验并确认是否发布 GitHub Release。",
+  "pendingRelease": false,
+  "nextAction": "v1.0.4 已发布 GitHub Release（内核 v95 / 适配 Antigravity 2.41.1）。",
   "skillBody": {
     "implemented": true,
     "source": "skill-details.json additionalDocuments (partner skill body renderedHtml)",
@@ -184,7 +184,7 @@
     "liveVerifiedAt": "2026-12-14T23:34:33.133Z",
     "released": true
   },
-  "published": false,
+  "published": true,
   "adaptation2411": {
     "kind": "i18n-message-catalog-migration",
     "clientVersion": "2.41.1",
@@ -214,7 +214,9 @@
     "liveVerified": true,
     "liveVerifiedNote": "用户于本机启动 2.41.1 客户端后 CDP 热注入 v95 成功：live-probe：kernel installed=true, native autoload=true, dictionary size=9970, restore fn=true, lang=zh-CN, UA Antigravity/2.41.1；live-scan 仅剩 5 条应保留英文（项目名/会话名/快捷键/模型名）。",
     "note": "2.41.1 将全部界面文案迁移到 chrome.i18n 消息目录（en.json 6,957 条）；原词典无法匹配 1,353 条。v95 以官方 zh-CN 目录为参考补 165 条静态词条 + 281 条带 $NAME$ 占位符的动态模板（字面量长度安全筛选，避免 on 等短词误伤），词库 9,805→9,970。",
-    "liveVerifiedAt": "2026-12-15T11:34:50.231Z"
+    "liveVerifiedAt": "2026-12-15T11:34:50.231Z",
+    "released": true,
+    "releasedAt": "2026-12-15T11:38:07.422Z"
   },
   "v95Verification": {
     "performed": true,
@@ -242,8 +244,9 @@
       "renderer": "renderer main.js 14,326,953→14,952,541 字节（sha a6b3efbc…→2247c7df…）；字面量 +7,647/-4,831；2.41.1 引入 chrome.i18n 消息目录（en 6,957 条消息 / 5,307 个唯一文本），原词库覆盖 3,955 条，1,353 条缺口 → 以官方 zh-CN 目录补 165 条静态词条 + 281 条 $NAME$ 占位符动态模板，覆盖提升至 4,403 条。"
     },
     "liveProbe": "用户于本机启动 2.41.1 客户端后 CDP 热注入 v95 成功：patchVersion=95、dictionary size=9970、lang=zh-CN、UA Antigravity/2.41.1；live-scan 无可见英文界面漏译（仅 5 条应保留的项目名/会话名/快捷键/模型名）。",
-    "released": false,
+    "released": true,
     "liveVerified": true,
-    "liveVerifiedAt": "2026-12-15T11:34:50.231Z"
+    "liveVerifiedAt": "2026-12-15T11:34:50.231Z",
+    "releasedAt": "2026-12-15T11:38:07.422Z"
   }
 }

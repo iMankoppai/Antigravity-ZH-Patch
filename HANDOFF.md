@@ -1,6 +1,6 @@
 # 交接文档（HANDOFF）
 
-> 最新本机构建：管理器 v1.0.3 / 内核 v94，支持 Antigravity 2.40.1。已内置免改包 CDP 自动附着守护（`CdpAutoAttachService`）、渲染层原生右键菜单加固、一键带 CDP 启动、浅色冰蓝极简 UI 与 `asInvoker` 免 UAC 运行，同时完整保留 ASAR 永久安装作为备用模式。本机当前保留 2.40.1 官方原版 `app.asar` 并以纯免改包模式运行。
+> 最新本机构建：管理器 v1.0.4 / 内核 v95，支持 Antigravity 2.41.1。已内置免改包 CDP 自动附着守护（`CdpAutoAttachService`）、渲染层原生右键菜单加固、一键带 CDP 启动、浅色冰蓝极简 UI 与 `asInvoker` 免 UAC 运行，同时完整保留 ASAR 永久安装作为备用模式。本机当前保留 2.41.1 官方原版 `app.asar` 并以纯免改包模式运行。
 
 写给接手本项目维护工作的人。目标：**不依赖任何口头交接，读完这份 + 按清单跑一遍，就能独立完成"官方更新后重新适配"的全流程**。
 
@@ -151,7 +151,7 @@ npm ci
 - **关键变化**：2.41.1 把界面文案整体迁到 `chrome.i18n` 消息目录（`/i18n/en.json`，6,957 条消息 / 5,307 个唯一文本），原词典只覆盖 3,955 条、1,353 条缺口。已用官方 zh-CN 目录译文补 `localization/v95-ui-additions.json` 的 165 条静态词条 + 281 条 `$NAME$` 占位符动态模板（写入 `translate.js`，按字面量长度安全筛选，避开 `on` 等短词误伤）→ 词库 9,805→**9,970 条**，`patchVersion` 94→95，`zh-bundle.js` `7d25dd69…`（7,122,138 字节）。
 - **锚点**：18/18 全部恰好命中，无需改补丁器与锚点清单。
 - **基线与门禁**：登记 2.41.1 官方原版基线（`e9b27e45…`）与隔离补丁版（`9f1c9cb8…`，14,800,724 字节）；新增 `tests/renderer/v241-ui-regression.cjs`（350 项）；`scripts/check-current.ps1 -AsarPath work/2-41-1-probe/isolated/app.asar -PristineAsarPath work/2-41-1-probe/app.asar` **45/45 全绿（0 失败 0 跳过）**。
-- **构建**：管理器 v1.0.4 本地构建（`3bdf7b2a…`，74,365,573 字节，内嵌 v95 / 2.41.1）并打包 `dist/Antigravity-ZH-1.0.4-Windows-x64.zip`；未发布 GitHub Release。
+- **构建**：管理器 v1.0.4 本地构建（`3bdf7b2a…`，74,365,573 字节，内嵌 v95 / 2.41.1）并打包 `dist/Antigravity-ZH-1.0.4-Windows-x64.zip`；已发布 GitHub Release（https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/tag/v1.0.4）。
 - **实机核验**：用户启动 2.41.1 客户端后 CDP 热注入 v95 成功（live-probe：kernel installed=true、dictionary size=9970、lang=zh-CN、UA Antigravity/2.41.1；live-scan 无可见英文漏译）。
 
 **2026-12-15（内核 v94 / 管理器 v1.0.3）：适配 Antigravity 2.40.1（仅版本号小版本）。**
@@ -176,5 +176,5 @@ npm ci
 **当前交接注意事项**
 1. `scripts/check-current.ps1` 含中文且无 BOM，**必须用 `pwsh` 7**；本机未永久安装 `app.asar` 时，跑源码门禁传 `-AsarPath ''` 或传入隔离归档路径；构建管理器需要 .NET 10 SDK（`global.json` 锁 10.0.100，rollForward latestFeature，本机路径 `C:\Users\24844\.dotnet\dotnet.exe`）。
 2. 自 2.34.0 起 Hub 为 `WebContentsView`，永久安装内嵌的 `zh-bundle.attach()` 已通过 `utils.getHubWebContents(win)` 解析真实页面；免改包 CDP 直接连接 `DevToolsActivePort` 里的 page 目标——**注意 2.40.0 起该页面是 `http://127.0.0.1`（此前为 https），注入器已同时兼容 http/https 回环**。
-3. v1.0.3 已发布 GitHub Release（https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/tag/v1.0.3 ）；具体哈希与状态一律以 [`当前状态.json`](当前状态.json) 为准。
-4. 本项目只保留当前版本 v1.0.3；历史逐版适配与发布记录不再随仓库提供。
+3. v1.0.4 已发布 GitHub Release（https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/tag/v1.0.4 ）；具体哈希与状态一律以 [`当前状态.json`](当前状态.json) 为准。
+4. 本项目只保留当前版本 v1.0.4；历史逐版适配与发布记录不再随仓库提供。
