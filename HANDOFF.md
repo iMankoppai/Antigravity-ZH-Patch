@@ -4,7 +4,7 @@
 
 写给接手本项目维护工作的人。目标：**不依赖任何口头交接，读完这份 + 按清单跑一遍，就能独立完成"官方更新后重新适配"的全流程**。
 
-- 编写日期：2026-10-31（持续随版本更新；最近整理：2026-12-15）。当前交接状态：管理器 v1.0.3（`asInvoker` 浅色极简版）/ 汉化内核 v94 / 适配 Antigravity 2.40.1 / 词库 9,805 条 / 技能与概览正文 1,138 篇 / 本机纯免改包模式。
+- 编写日期：2026-10-31（持续随版本更新；最近整理：2026-12-15）。当前交接状态：管理器 v1.0.4（`asInvoker` 浅色极简版）/ 汉化内核 v95 / 适配 Antigravity 2.41.1 / 词库 9,970 条 / 技能与概览正文 1,138 篇 / 本机纯免改包模式。
 - 当前基线（版本、哈希、最近验证）**只看一处**：根目录 [`当前状态.json`](当前状态.json)。本文件的数字是交接时点快照。
 - 规范性流程（怎样才算做对、发布判定标准）在 [`docs/项目维护与交付指导书.md`](docs/项目维护与交付指导书.md)；本文件是实操手册，两者冲突时以指导书 + 实际门禁为准。
 
@@ -144,7 +144,15 @@ npm ci
 - **技能与概览正文边界**：弹窗（`[data-testid="doc-row-modal"]`）与插件详情页概览（`section[aria-label="Readme"]`）正文均按 Markdown 指纹匹配；官方改正文会导致失配、回退英文。内核已采用「轻量索引 + 主进程 Brotli 压缩正文池 + Promise-Bridge 按需懒加载」，989 条 `additionalDocuments`（928 篇插件技能 + 56 篇插件概览 `README.md` + 5 篇内置附加）+ 149 条内置/核心正文压缩后 `zh-bundle.js` 约 6.6 MB、页面首次注入仅 ~2.6 MB，正文仅在点开弹窗或概览页时按篇下发。译文原文分别存于 `localization/partner-skill-docs/` 与 `localization/plugin-readmes/`。
 - **天青蓝气泡纯配色补丁依赖用户消息选择器**：自 2.32.1 起补丁不再改动布局尺寸，仅针对 `body:not(.theme-dark)` / `body.theme-dark` 下的 `.agy-user-bubble-frame:has(> [data-testid="user-message-bubble"])`、`[data-testid="user-message-bubble"]` 与 `[data-testid="user-message-content"]` 覆写颜色；若官方后续调整对应属性或类名，需同步更新 `theme-azure-bubble.css`，`tests/renderer/azure-theme-regression.cjs`（12 项）负责守护配色与零尺寸变化。
 
-## 10. 当前状态（内核 v94 / Antigravity 2.40.1）
+## 10. 当前状态（内核 v95 / Antigravity 2.41.1）
+
+**2026-12-15 晚（内核 v95 / 管理器 v1.0.4）：适配 Antigravity 2.41.1（chrome.i18n 消息目录迁移）。**
+- **版本与差分**：官方自动更新把 `app.asar` 整体替换为 2.41.1（7,675,748 字节 / `e9b27e45…`）并删除 `app.asar.bak`（常态）。2.40.1→2.41.1：45 个模块变化、3 个模块删除（`dist/actuator/pinnedLsCert.js`、`dist/actuator/testCerts.js`、`dist/certTrust.js`）、1,149 个条目一致；渲染端 `main.js` 14,326,953→14,952,541 字节（`a6b3efbc…`→`2247c7df…`），字面量 +7,647 / -4,831。
+- **关键变化**：2.41.1 把界面文案整体迁到 `chrome.i18n` 消息目录（`/i18n/en.json`，6,957 条消息 / 5,307 个唯一文本），原词典只覆盖 3,955 条、1,353 条缺口。已用官方 zh-CN 目录译文补 `localization/v95-ui-additions.json` 的 165 条静态词条 + 281 条 `$NAME$` 占位符动态模板（写入 `translate.js`，按字面量长度安全筛选，避开 `on` 等短词误伤）→ 词库 9,805→**9,970 条**，`patchVersion` 94→95，`zh-bundle.js` `7d25dd69…`（7,122,138 字节）。
+- **锚点**：18/18 全部恰好命中，无需改补丁器与锚点清单。
+- **基线与门禁**：登记 2.41.1 官方原版基线（`e9b27e45…`）与隔离补丁版（`9f1c9cb8…`，14,800,724 字节）；新增 `tests/renderer/v241-ui-regression.cjs`（350 项）；`scripts/check-current.ps1 -AsarPath work/2-41-1-probe/isolated/app.asar -PristineAsarPath work/2-41-1-probe/app.asar` **45/45 全绿（0 失败 0 跳过）**。
+- **构建**：管理器 v1.0.4 本地构建（`3bdf7b2a…`，74,365,573 字节，内嵌 v95 / 2.41.1）并打包 `dist/Antigravity-ZH-1.0.4-Windows-x64.zip`；未发布 GitHub Release。
+- **实机核验**：用户启动 2.41.1 客户端后 CDP 热注入 v95 成功（live-probe：kernel installed=true、dictionary size=9970、lang=zh-CN、UA Antigravity/2.41.1；live-scan 无可见英文漏译）。
 
 **2026-12-15（内核 v94 / 管理器 v1.0.3）：适配 Antigravity 2.40.1（仅版本号小版本）。**
 - **版本与差分**：官方自动更新把 `app.asar` 整体替换为 2.40.1（7,635,095 字节 / `83737eca…`）并删除 `app.asar.bak`（常态）。与 2.40.0 逐模块差分：仅 `package.json` 的 `version` 由 2.40.0→2.40.1，其余 1,196 个条目逐项一致；渲染端 `main.js` 未变（14,326,953 字节 / `a6b3efbc…`），无新增界面文案。
