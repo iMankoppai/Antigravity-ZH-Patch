@@ -19,11 +19,11 @@
   "managerExeNote": "v1.0.7 本地构建（内核 v97 / 10,491 词条）：适配 Antigravity 2.43.0（chrome.i18n 消息目录扩充 + 渲染端引导页/限额提示），内嵌 2.43.0 官方基线；根目录 EXE 与 dist 发布包一致。",
   "releaseZip": "dist/Antigravity-ZH-1.0.7-Windows-x64.zip",
   "releaseZipSha256": "7b59a1e2ec70dea1c6a9237701cfafb3d38acf6ae47f542fa3a8240a1228ac37",
-  "publishedInfo": "v1.0.7 已本地构建并打包（dist/Antigravity-ZH-1.0.7-Windows-x64.zip），尚未发布 GitHub Release，已完成运行中 2.43.0 客户端实机 CDP 热注入核验。",
-  "updatedAt": "2026-12-23T05:25:31.937Z",
+  "publishedInfo": "v1.0.7（最终归档版）已发布至 GitHub Release（https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/tag/v1.0.7），含全部 4 个校验资产，并已完成运行中 2.43.0 客户端实机 CDP 热注入核验。",
+  "updatedAt": "2026-12-23T08:06:00.000Z",
   "patchVersion": 97,
   "installedPatchVersion": null,
-  "releaseUrl": "https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/tag/v1.0.4",
+  "releaseUrl": "https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/tag/v1.0.7",
   "trayIcon": {
     "palette": "violet-purple",
     "bitDepth": 32,
@@ -86,8 +86,8 @@
   "sourceKernelSha256": "e340f0d8a6744847f28e68d746f5ce3c0050d62d20c82708b2bb667555fd0bb5",
   "permanentInstallPending": false,
   "installedDiskPatchVersion": null,
-  "pendingRelease": true,
-  "nextAction": "v1.0.7（内核 v97 / 适配 Antigravity 2.43.0）已完成全量门禁 47/47 与实机 CDP 热注入核验；未发布 GitHub Release。",
+  "pendingRelease": false,
+  "nextAction": "v1.0.7（内核 v97 / 适配 Antigravity 2.43.0）已作为最终归档版发布至 GitHub Release；后续直接使用 Antigravity 2.43.0 官方内置简体中文。",
   "skillBody": {
     "implemented": true,
     "source": "skill-details.json additionalDocuments (partner skill body renderedHtml)",
@@ -187,7 +187,7 @@
     "liveVerifiedAt": "2026-12-14T23:34:33.133Z",
     "released": true
   },
-  "published": false,
+  "published": true,
   "adaptation2411": {
     "kind": "i18n-message-catalog-migration",
     "clientVersion": "2.41.1",
@@ -372,7 +372,8 @@
     "liveVerified": true,
     "liveVerifiedAt": "2026-12-23T05:25:31.937Z",
     "liveVerifiedNote": "运行中 2.43.0 客户端 CDP 热注入 v97 成功：live-probe kernel installed=true, native autoload=true, dictionary size=10491, restore fn=true, UA Antigravity/2.43.0；live-scan 无可见英文界面漏译。",
-    "released": false
+    "released": true,
+    "releasedAt": "2026-12-23T08:06:00.000Z"
   },
   "v97Verification": {
     "performed": true,
@@ -395,6 +396,7 @@
     "anchorsAllPass": true,
     "liveVerified": true,
     "liveVerifiedAt": "2026-12-23T05:25:31.937Z",
-    "released": false
+    "released": true,
+    "releasedAt": "2026-12-23T08:06:00.000Z"
   }
 }
