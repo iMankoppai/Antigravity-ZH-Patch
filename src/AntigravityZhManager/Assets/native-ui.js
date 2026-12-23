@@ -22,6 +22,8 @@ function createNativeUi(dictionary) {
     [/^File: (.+) on (.+)$/, m => `文件：${m[2]} 上的 ${m[1]}`],
     // 2.27.0 WebAuthn 登录提示（webauthn.js）：站点标识保留原样。
     [/^Sign in to (.+)$/, m => `登录 ${m[1]}`],
+    // 2.42.0 webviewBrowser 剪贴板读取原生确认框(message 带 origin)。
+    [/^(.+) wants to read your clipboard\.$/, m => `${m[1]} 想要读取您的剪贴板。`],
   ];
   function translateSingle(value) {
     if (Object.hasOwn(dictionary, value)) return dictionary[value];

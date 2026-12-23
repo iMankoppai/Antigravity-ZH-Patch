@@ -2581,6 +2581,240 @@
           "recordedAt": "2026-12-15T11:05:46.325Z"
         }
       ]
+    },
+    {
+      "productVersion": "2.41.3",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "0f68c477cc8f4e2bdfb4b34c1466d6ff00e100c19fcf381496cf756de1233048",
+        "bytes": 7675748,
+        "productVersion": "2.41.3",
+        "source": "target",
+        "path": "work/2-41-3-probe/app.asar",
+        "recordedAt": "2026-12-18T04:56:05.397Z"
+      },
+      "compatibility": {
+        "packageSignatureSha256": "e66275acc35179b0f73d6d0b6b33aa7e1fa4cd54e16938f400172de21b5c784e",
+        "targetSha256": {
+          "dist/ipcHandlers.js": "fcfc1d89a3f444f0691b3385c037aedeca1bb9850ab8cc54c1a21a96f54872ee",
+          "dist/main.js": "ed9af603bbb848990bf43347ad01d7438895bccfa8a1217aa2d4c6b06f28ba6f",
+          "dist/utils.js": "af9d406df9a4499160697376501cfda83c50a2d5167ab42e4a6f50b4c93ddcc3",
+          "dist/tray.js": "7bd3c220612fc9d67f545445eeb740df1a8a98c4948e14757222187b9dc8692e",
+          "dist/ideInstall/wizard.js": "73f83f8724973fdba615840ff91a576bba3dd0d0c6a4adbfbfb498e05c75e89a",
+          "dist/provisionSplash.js": "920010a228d15c2742251b9a4ae077ba7ac6865092a9fc3c5966f9a28df38831",
+          "dist/remote/disconnectedPage.js": "16a012902fcdcd17437e79c5f84acca6f06d059f2943cb8da8a07b71a46898b7"
+        }
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "const electron_1 = require(\"electron\");",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "async function invokeWindowLoadUrl(win, url) {",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "    void loadHubWindowUrl(win, url, { skipBootstrapMint });\n    return win;\n",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": [
+        {
+          "sha256": "aac8615ce5b8ff746a83dbeb6f3cc2733a5988dd2417f8199fa1795495de9f57",
+          "kernelSha256": "7d25dd69f66139270c64b7eb777b5db6e1c31df5670059d697efea884a29bd0d",
+          "bytes": 14800724,
+          "recordedAt": "2026-12-18T04:56:44.447Z"
+        }
+      ]
+    },
+    {
+      "productVersion": "2.42.0",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "bbf8e02cfd449ce29ea0f3276dfc536150321ea5c385bf1d95a436a464961d05",
+        "bytes": 8260069,
+        "productVersion": "2.42.0",
+        "source": "target",
+        "path": "work/2-42-0-probe/app.asar",
+        "recordedAt": "2026-12-18T19:20:12.841Z"
+      },
+      "compatibility": {
+        "packageSignatureSha256": "e66275acc35179b0f73d6d0b6b33aa7e1fa4cd54e16938f400172de21b5c784e",
+        "targetSha256": {
+          "dist/ipcHandlers.js": "fcfc1d89a3f444f0691b3385c037aedeca1bb9850ab8cc54c1a21a96f54872ee",
+          "dist/main.js": "603bb7bdfd0809d0da3e5ec282efe1de8469f9c6765c46042b5d01fa341eee09",
+          "dist/utils.js": "af9d406df9a4499160697376501cfda83c50a2d5167ab42e4a6f50b4c93ddcc3",
+          "dist/tray.js": "7bd3c220612fc9d67f545445eeb740df1a8a98c4948e14757222187b9dc8692e",
+          "dist/ideInstall/wizard.js": "73f83f8724973fdba615840ff91a576bba3dd0d0c6a4adbfbfb498e05c75e89a",
+          "dist/provisionSplash.js": "920010a228d15c2742251b9a4ae077ba7ac6865092a9fc3c5966f9a28df38831",
+          "dist/remote/disconnectedPage.js": "16a012902fcdcd17437e79c5f84acca6f06d059f2943cb8da8a07b71a46898b7"
+        }
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "const electron_1 = require(\"electron\");",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "async function invokeWindowLoadUrl(win, url) {",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "    void loadHubWindowUrl(win, url, { skipBootstrapMint });\n    return win;\n",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": [
+        {
+          "sha256": "25ea743a626713b6564bc0dc1c52a0b5e4262f186524e6af18c065428f6524ff",
+          "kernelSha256": "c3ffa82a568615e51880c231fd66ddc841ca0a927d5c499974938d1b93ad04cc",
+          "bytes": 15444041,
+          "recordedAt": "2026-12-18T19:38:09.240Z"
+        }
+      ]
+    },
+    {
+      "productVersion": "2.43.0",
+      "platform": "win32",
+      "arch": "x64",
+      "pristine": {
+        "sha256": "817d08c3ddaf271b6f024dab73c15f6f2b05b65a6e88f840603c5c2a3b3b850f",
+        "bytes": 8688903,
+        "productVersion": "2.43.0",
+        "source": "target",
+        "path": "work/2-43-0-probe/app.asar",
+        "recordedAt": "2026-12-23T05:12:21.545Z"
+      },
+      "compatibility": {
+        "packageSignatureSha256": "e66275acc35179b0f73d6d0b6b33aa7e1fa4cd54e16938f400172de21b5c784e",
+        "targetSha256": {
+          "dist/ipcHandlers.js": "fcfc1d89a3f444f0691b3385c037aedeca1bb9850ab8cc54c1a21a96f54872ee",
+          "dist/main.js": "e725cb857f787ff2ac97f29b7d8d14767f90b935d78d64dc64c341dc5a4702a9",
+          "dist/utils.js": "af9d406df9a4499160697376501cfda83c50a2d5167ab42e4a6f50b4c93ddcc3",
+          "dist/tray.js": "7bd3c220612fc9d67f545445eeb740df1a8a98c4948e14757222187b9dc8692e",
+          "dist/ideInstall/wizard.js": "73f83f8724973fdba615840ff91a576bba3dd0d0c6a4adbfbfb498e05c75e89a",
+          "dist/provisionSplash.js": "920010a228d15c2742251b9a4ae077ba7ac6865092a9fc3c5966f9a28df38831",
+          "dist/remote/disconnectedPage.js": "16a012902fcdcd17437e79c5f84acca6f06d059f2943cb8da8a07b71a46898b7"
+        }
+      },
+      "requiredTargets": [
+        "dist/ipcHandlers.js",
+        "dist/main.js",
+        "dist/utils.js",
+        "dist/tray.js"
+      ],
+      "requiredEntries": {
+        "dist/ipcHandlers.js": true,
+        "dist/main.js": true,
+        "dist/tray.js": true,
+        "dist/utils.js": true
+      },
+      "requiredAnchors": [
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspace'",
+          "count": 1
+        },
+        {
+          "target": "dist/ipcHandlers.js",
+          "text": "title: 'Open workspaces'",
+          "count": 1
+        },
+        {
+          "target": "dist/main.js",
+          "text": "const electron_1 = require(\"electron\");",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "async function invokeWindowLoadUrl(win, url) {",
+          "count": 1
+        },
+        {
+          "target": "dist/utils.js",
+          "text": "    void loadHubWindowUrl(win, url, { skipBootstrapMint });\n    return win;\n",
+          "count": 1
+        },
+        {
+          "target": "dist/tray.js",
+          "text": "Menu.buildFromTemplate(actions)",
+          "count": 1
+        }
+      ],
+      "missingTargets": [],
+      "knownPatchedSha256": [
+        {
+          "sha256": "3c460d45bb9f99c2152e6ae9370ac1a5440587184d246fd89e8494b54c56d800",
+          "kernelSha256": "e340f0d8a6744847f28e68d746f5ce3c0050d62d20c82708b2bb667555fd0bb5",
+          "bytes": 15899901,
+          "recordedAt": "2026-12-23T05:20:39.862Z"
+        }
+      ]
     }
   ]
 }

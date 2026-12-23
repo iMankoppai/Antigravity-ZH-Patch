@@ -1,10 +1,10 @@
 # 交接文档（HANDOFF）
 
-> 最新本机构建：管理器 v1.0.4 / 内核 v95，支持 Antigravity 2.41.1。已内置免改包 CDP 自动附着守护（`CdpAutoAttachService`）、渲染层原生右键菜单加固、一键带 CDP 启动、浅色冰蓝极简 UI 与 `asInvoker` 免 UAC 运行，同时完整保留 ASAR 永久安装作为备用模式。本机当前保留 2.41.1 官方原版 `app.asar` 并以纯免改包模式运行。
+> 最新本机构建：管理器 v1.0.7 / 内核 v97，支持 Antigravity 2.43.0。已内置免改包 CDP 自动附着守护（`CdpAutoAttachService`）、渲染层原生右键菜单加固、一键带 CDP 启动、浅色冰蓝极简 UI 与 `asInvoker` 免 UAC 运行，同时完整保留 ASAR 永久安装作为备用模式。本机当前保留 2.43.0 官方原版 `app.asar` 并以纯免改包模式运行。
 
 写给接手本项目维护工作的人。目标：**不依赖任何口头交接，读完这份 + 按清单跑一遍，就能独立完成"官方更新后重新适配"的全流程**。
 
-- 编写日期：2026-10-31（持续随版本更新；最近整理：2026-12-15）。当前交接状态：管理器 v1.0.4（`asInvoker` 浅色极简版）/ 汉化内核 v95 / 适配 Antigravity 2.41.1 / 词库 9,970 条 / 技能与概览正文 1,138 篇 / 本机纯免改包模式。
+- 编写日期：2026-10-31（持续随版本更新；最近整理：2026-12-23）。当前交接状态：管理器 v1.0.7（`asInvoker` 浅色极简版）/ 汉化内核 v97 / 适配 Antigravity 2.43.0 / 词库 10,491 条 / 技能与概览正文 1,138 篇 / 本机纯免改包模式。
 - 当前基线（版本、哈希、最近验证）**只看一处**：根目录 [`当前状态.json`](当前状态.json)。本文件的数字是交接时点快照。
 - 规范性流程（怎样才算做对、发布判定标准）在 [`docs/项目维护与交付指导书.md`](docs/项目维护与交付指导书.md)；本文件是实操手册，两者冲突时以指导书 + 实际门禁为准。
 
@@ -144,7 +144,31 @@ npm ci
 - **技能与概览正文边界**：弹窗（`[data-testid="doc-row-modal"]`）与插件详情页概览（`section[aria-label="Readme"]`）正文均按 Markdown 指纹匹配；官方改正文会导致失配、回退英文。内核已采用「轻量索引 + 主进程 Brotli 压缩正文池 + Promise-Bridge 按需懒加载」，989 条 `additionalDocuments`（928 篇插件技能 + 56 篇插件概览 `README.md` + 5 篇内置附加）+ 149 条内置/核心正文压缩后 `zh-bundle.js` 约 6.6 MB、页面首次注入仅 ~2.6 MB，正文仅在点开弹窗或概览页时按篇下发。译文原文分别存于 `localization/partner-skill-docs/` 与 `localization/plugin-readmes/`。
 - **天青蓝气泡纯配色补丁依赖用户消息选择器**：自 2.32.1 起补丁不再改动布局尺寸，仅针对 `body:not(.theme-dark)` / `body.theme-dark` 下的 `.agy-user-bubble-frame:has(> [data-testid="user-message-bubble"])`、`[data-testid="user-message-bubble"]` 与 `[data-testid="user-message-content"]` 覆写颜色；若官方后续调整对应属性或类名，需同步更新 `theme-azure-bubble.css`，`tests/renderer/azure-theme-regression.cjs`（12 项）负责守护配色与零尺寸变化。
 
-## 10. 当前状态（内核 v95 / Antigravity 2.41.1）
+## 10. 当前状态（内核 v97 / Antigravity 2.43.0）
+
+**2026-12-23（内核 v97 / 管理器 v1.0.7）：适配 Antigravity 2.43.0（chrome.i18n 消息目录扩充 + 渲染端引导页/限额提示）。**
+- **版本与差分**：官方自动更新把 `app.asar` 整体替换为 2.43.0（8,688,903 字节 / `817d08c3…`）并删除 `app.asar.bak`（常态）。2.42.0→2.43.0：29 个模块变化（集中在 Computer Use / `computerActuator` / `desktopHost` / `scriptJail`，`menu.js` / `computerTray.js` / `main.js` 仅逻辑微调无新增菜单项）、1 个模块新增（`dist/computer/hubWindowSpace.js`）、0 个删除、0 unverified；渲染端 `main.js` 15,497,402→15,820,699 字节，字面量 +1,126/-270，界面候选 262（经复核补 15 条引导页/限额/自定义工作区静态词条）。
+- **i18n 词库**：2.43.0 的 `chrome.i18n` 消息目录 en 7,311→7,577 条消息（+362/-96，5,794 个唯一文本，新增唯一消息 337 条，270 条未直接命中词库）。补 `localization/v97-ui-additions.json` 193 条静态词条（含 10 条人工补译官方英文回退项 + 15 条渲染端候选）+ 79 条动态模板（其中 `View (?:all )?(\d+) comments?` 置于 `unshift` 优先于 `uiTemplates` 宽泛规则，其余放回底部兜底前避免抢占旧规则）→ 词库 10,298→**10,491 条**，`patchVersion` 96→97，`zh-bundle.js` `e340f0d8…`（7,208,160 字节）。
+- **锚点**：18/18 全部恰好命中，无需改补丁器与锚点清单。
+- **基线与门禁**：登记 2.43.0 官方原版基线（`817d08c3…`）与隔离补丁版（`3c460d45…`，15,899,901 字节）；新增 `tests/renderer/v243-ui-regression.cjs`（413 项）并加入 check-current；`scripts/check-current.ps1 -AsarPath work/2-43-0-probe/isolated/app.asar -PristineAsarPath work/2-43-0-probe/app.asar` **47/47 全绿（0 失败 0 跳过）**。
+- **构建**：管理器 v1.0.7 本地构建（`83b0b991…`，74,414,316 字节，内嵌 v97 / 2.43.0）并打包 `dist/Antigravity-ZH-1.0.7-Windows-x64.zip`（`7b59a1e2…`）；已替换根目录 EXE，未发布 GitHub Release。
+- **实机核验**：对运行中的 2.43.0 客户端 CDP 热注入 v97 成功（`kernel installed=true`、`dictionary size=10491`、`restore fn=true`、`UA Antigravity/2.43.0`；`live-scan` 无可见英文界面漏译）。
+
+**2026-12-19（内核 v96 / 管理器 v1.0.6）：适配 Antigravity 2.42.0（chrome.i18n 消息目录扩充 + 主进程 Computer Use 新模块）。**
+- **版本与差分**：官方自动更新把 `app.asar` 整体替换为 2.42.0（8,260,069 字节 / `bbf8e02c…`）并删除 `app.asar.bak`（常态）。2.41.3→2.42.0：56 个模块变化、14 个模块新增（`dist/computer/*`、`dist/computerActuator/*`、`dist/desktopHost/localPreviewPort.js`、`dist/scriptJailLockdown.js`）、5 个模块删除（`dist/browserEngine/*`、`dist/computer/macComputerDriver.js`、`dist/computer/windowsComputerDriver.js`）、1,133 个条目一致；渲染端 `main.js` 14,952,427→15,497,402 字节（`6fc52447…`→`99440909…`），字面量 +1,651/-305、界面候选 390，经复核确认的界面文案补 11 条静态词条 + 6 条动态模板。
+- **i18n 词库**：2.42.0 的 `chrome.i18n` 消息目录 en 6,957→7,311 条消息（+436/-82，5,577 个唯一文本）；v95 实测覆盖 4,392/5,577（缺 1,185 条）。以 2.42.0 官方 zh-CN 目录为参考，补 `localization/v96-ui-additions.json` 的 328 条静态词条（317 条来自官方 zh-CN 目录 + 11 条界面候选复核） + 93 条 `$NAME$` 占位符动态模板（按字面量长度安全筛选并做核心术语校正）→ 词库 9,970→**10,298 条**，`patchVersion` 95→96，`zh-bundle.js` `c3ffa82a…`（7,181,134 字节）；覆盖率 4,392→4,802。
+- **锚点**：18/18 全部恰好命中，无需改补丁器与锚点清单。
+- **基线与门禁**：登记 2.42.0 官方原版基线（`bbf8e02c…`）与隔离补丁版（`25ea743a…`，15,444,041 字节）；新增 `tests/renderer/v242-ui-regression.cjs`（676 项）并加入 check-current；`scripts/check-current.ps1 -AsarPath work/2-42-0-probe/isolated/app.asar -PristineAsarPath work/2-42-0-probe/app.asar` **46/46 全绿（0 失败 0 跳过）**。
+- **构建**：管理器 v1.0.6 本地构建（`8088e918…`，74,397,623 字节，内嵌 v96 / 2.42.0）并打包 `dist/Antigravity-ZH-1.0.6-Windows-x64.zip`；未发布 GitHub Release。
+- **实机核验**：待用户实机验收（完成前不认定通过）。
+
+**2026-12-18（内核 v95 / 管理器 v1.0.5）：适配 Antigravity 2.41.3（版本小版本 + 渲染端特性门控微调，无界面文案变化）。**
+- **版本与差分**：官方自动更新把 `app.asar` 整体替换为 2.41.3（7,675,748 字节 / `0f68c477…`）并删除 `app.asar.bak`（常态）。2.41.1→2.41.3：仅 `package.json` 的 `version` 由 2.41.1→2.41.3，其余 1,193 个条目逐项一致（0 增 0 删）；渲染端 `main.js` 14,952,541→14,952,427 字节（`2247c7df…`→`6fc52447…`），字面量集合 0 增 0 减（唯一重数变化 `enterprise` 40→39）；121 个 hunk 中 120 个为压缩器标识符重命名，仅 1 处语义变化：`generativeUi` 的 enterprise `applyFirst` 强制禁用门控被移除（非界面文案）。无界面文案候选。
+- **锚点**：18/18 全部恰好命中，无需改补丁器与锚点清单。
+- **内核与词库**：无界面文案变化，无词库/运行时改动，沿用 v95 / **9,970 条**；`zh-bundle.js` `7d25dd69…`（7,122,138 字节）未改。
+- **基线与门禁**：登记 2.41.3 官方原版基线（`0f68c477…`）与隔离补丁版（`aac8615c…`，14,800,724 字节）；`scripts/check-current.ps1 -AsarPath work/2-41-3-probe/isolated/app.asar -PristineAsarPath work/2-41-3-probe/app.asar` **45/45 全绿（0 失败 0 跳过）**。
+- **构建**：管理器 v1.0.5 本地构建（`771ca0a9…`，74,365,742 字节，内嵌 v95 / 2.41.3）并打包 `dist/Antigravity-ZH-1.0.5-Windows-x64.zip`；未发布 GitHub Release。
+- **实机核验**：恢复 2.41.3 客户端窗口后 CDP 热注入 v95 成功（live-probe：kernel installed=true、dictionary size=9970、lang=zh-CN、UA Antigravity/2.41.3；live-scan 仅剩 5 个应保留的唯一英文专名）。
 
 **2026-12-15 晚（内核 v95 / 管理器 v1.0.4）：适配 Antigravity 2.41.1（chrome.i18n 消息目录迁移）。**
 - **版本与差分**：官方自动更新把 `app.asar` 整体替换为 2.41.1（7,675,748 字节 / `e9b27e45…`）并删除 `app.asar.bak`（常态）。2.40.1→2.41.1：45 个模块变化、3 个模块删除（`dist/actuator/pinnedLsCert.js`、`dist/actuator/testCerts.js`、`dist/certTrust.js`）、1,149 个条目一致；渲染端 `main.js` 14,326,953→14,952,541 字节（`a6b3efbc…`→`2247c7df…`），字面量 +7,647 / -4,831。
@@ -176,5 +200,5 @@ npm ci
 **当前交接注意事项**
 1. `scripts/check-current.ps1` 含中文且无 BOM，**必须用 `pwsh` 7**；本机未永久安装 `app.asar` 时，跑源码门禁传 `-AsarPath ''` 或传入隔离归档路径；构建管理器需要 .NET 10 SDK（`global.json` 锁 10.0.100，rollForward latestFeature，本机路径 `C:\Users\24844\.dotnet\dotnet.exe`）。
 2. 自 2.34.0 起 Hub 为 `WebContentsView`，永久安装内嵌的 `zh-bundle.attach()` 已通过 `utils.getHubWebContents(win)` 解析真实页面；免改包 CDP 直接连接 `DevToolsActivePort` 里的 page 目标——**注意 2.40.0 起该页面是 `http://127.0.0.1`（此前为 https），注入器已同时兼容 http/https 回环**。
-3. v1.0.4 已发布 GitHub Release（https://github.com/iMankoppai/Antigravity-ZH-Patch/releases/tag/v1.0.4 ）；具体哈希与状态一律以 [`当前状态.json`](当前状态.json) 为准。
-4. 本项目只保留当前版本 v1.0.4；历史逐版适配与发布记录不再随仓库提供。
+3. v1.0.7 已本地构建并打包（尚未发布 GitHub Release）；具体哈希与状态一律以 [`当前状态.json`](当前状态.json) 为准。
+4. 本项目只保留当前版本 v1.0.7；历史逐版适配与发布记录不再随仓库提供。

@@ -1,4 +1,4 @@
-<#
+﻿<#
 .SYNOPSIS
     Antigravity 汉化项目统一检查入口。
 
@@ -157,6 +157,8 @@ if (-not $SkipBrowser -and $chromeOk) {
         $null = Invoke-Check 'v238-ui-regression' @('tests/renderer/v238-ui-regression.cjs') $true -Retries 1
         $null = Invoke-Check 'v239-ui-regression' @('tests/renderer/v239-ui-regression.cjs') $true -Retries 1
         $null = Invoke-Check 'v241-ui-regression' @('tests/renderer/v241-ui-regression.cjs') $true -Retries 1
+        $null = Invoke-Check 'v242-ui-regression' @('tests/renderer/v242-ui-regression.cjs') $true -Retries 1
+        $null = Invoke-Check 'v243-ui-regression' @('tests/renderer/v243-ui-regression.cjs') $true -Retries 1
     } finally { $env:ZH_CHROME_PATH = $old }
 } else {
     Add-Result 'renderer-regression' 'SKIP' '未运行浏览器回归（依赖不可用或显式跳过）'
